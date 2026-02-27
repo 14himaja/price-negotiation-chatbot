@@ -1,0 +1,711 @@
+{
+  "languages": [
+    {
+      "language": "Word Document",
+      "size": 6380198,
+      "percentage": 56.26,
+      "suffixes": [
+        ".docx"
+      ],
+      "file_count": 14
+    },
+    {
+      "language": "PDF",
+      "size": 3003109,
+      "percentage": 26.48,
+      "suffixes": [
+        ".pdf"
+      ],
+      "file_count": 4
+    },
+    {
+      "language": "HTML",
+      "size": 766537,
+      "percentage": 6.76,
+      "suffixes": [
+        ".html"
+      ],
+      "file_count": 9
+    },
+    {
+      "language": "CSS",
+      "size": 763852,
+      "percentage": 6.74,
+      "suffixes": [
+        ".css"
+      ],
+      "file_count": 16
+    },
+    {
+      "language": "JavaScript",
+      "size": 311641,
+      "percentage": 2.75,
+      "suffixes": [
+        ".js"
+      ],
+      "file_count": 20
+    },
+    {
+      "language": "JSON",
+      "size": 111471,
+      "percentage": 0.98,
+      "suffixes": [
+        ".json"
+      ],
+      "file_count": 19
+    },
+    {
+      "language": "Markdown",
+      "size": 4382,
+      "percentage": 0.04,
+      "suffixes": [
+        ".md"
+      ],
+      "file_count": 1
+    },
+    {
+      "language": "Text",
+      "size": 63,
+      "percentage": 0.0,
+      "suffixes": [
+        ".txt"
+      ],
+      "file_count": 2
+    }
+  ],
+  "nodes": [
+    {
+      "id": "home",
+      "type": "function",
+      "file_path": "price negotiation\\app.py"
+    },
+    {
+      "id": "start",
+      "type": "function",
+      "file_path": "price negotiation\\app.py"
+    },
+    {
+      "id": "login",
+      "type": "function",
+      "file_path": "price negotiation\\app.py"
+    },
+    {
+      "id": "register",
+      "type": "function",
+      "file_path": "price negotiation\\app.py"
+    },
+    {
+      "id": "aboutus",
+      "type": "function",
+      "file_path": "price negotiation\\app.py"
+    },
+    {
+      "id": "contact",
+      "type": "function",
+      "file_path": "price negotiation\\app.py"
+    },
+    {
+      "id": "shop",
+      "type": "function",
+      "file_path": "price negotiation\\app.py"
+    },
+    {
+      "id": "cart",
+      "type": "function",
+      "file_path": "price negotiation\\app.py"
+    },
+    {
+      "id": "product",
+      "type": "function",
+      "file_path": "price negotiation\\app.py"
+    },
+    {
+      "id": "wishlist",
+      "type": "function",
+      "file_path": "price negotiation\\app.py"
+    },
+    {
+      "id": "webhook",
+      "type": "function",
+      "file_path": "price negotiation\\app.py"
+    },
+    {
+      "id": "app.route",
+      "type": "external",
+      "module": "app"
+    },
+    {
+      "id": "render_template",
+      "type": "external",
+      "module": "flask"
+    },
+    {
+      "id": "strip",
+      "type": "external",
+      "module": "strip"
+    },
+    {
+      "id": "connect_database.get_name",
+      "type": "external",
+      "module": "connect_database"
+    },
+    {
+      "id": "connect_database.login",
+      "type": "external",
+      "module": "connect_database"
+    },
+    {
+      "id": "connect_database.register_account",
+      "type": "external",
+      "module": "connect_database"
+    },
+    {
+      "id": "request.get_json",
+      "type": "external",
+      "module": "flask"
+    },
+    {
+      "id": "req.get",
+      "type": "external",
+      "module": "req"
+    },
+    {
+      "id": "get",
+      "type": "external",
+      "module": "get"
+    },
+    {
+      "id": "fulfillment_response.get",
+      "type": "external",
+      "module": "fulfillment_response"
+    },
+    {
+      "id": "conversations.append",
+      "type": "external",
+      "module": "conversations"
+    },
+    {
+      "id": "jsonify",
+      "type": "external",
+      "module": "flask"
+    },
+    {
+      "id": "parameters.get",
+      "type": "external",
+      "module": "parameters"
+    },
+    {
+      "id": "join",
+      "type": "external",
+      "module": "join"
+    },
+    {
+      "id": "connect_database.customer_table",
+      "type": "external",
+      "module": "connect_database"
+    },
+    {
+      "id": "chatbot.get_price",
+      "type": "external",
+      "module": "chatbot"
+    },
+    {
+      "id": "chatbot.perform_negotiation",
+      "type": "external",
+      "module": "chatbot"
+    },
+    {
+      "id": "products_list.clear",
+      "type": "external",
+      "module": "products_list"
+    },
+    {
+      "id": "json.dump",
+      "type": "external",
+      "module": "json"
+    },
+    {
+      "id": "file.read",
+      "type": "external",
+      "module": "file"
+    },
+    {
+      "id": "req_data.get",
+      "type": "external",
+      "module": "req_data"
+    },
+    {
+      "id": "percentage.strip",
+      "type": "external",
+      "module": "percentage"
+    },
+    {
+      "id": "connect_database.get_product_id",
+      "type": "external",
+      "module": "connect_database"
+    },
+    {
+      "id": "products_list.append",
+      "type": "external",
+      "module": "products_list"
+    },
+    {
+      "id": "__main__",
+      "type": "entrypoint",
+      "file_path": "price negotiation\\app.py"
+    },
+    {
+      "id": "app.run",
+      "type": "external",
+      "module": "app"
+    },
+    {
+      "id": "get_price",
+      "type": "function",
+      "file_path": "price negotiation\\chatbot.py"
+    },
+    {
+      "id": "perform_negotiation",
+      "type": "function",
+      "file_path": "price negotiation\\chatbot.py"
+    },
+    {
+      "id": "file.write",
+      "type": "external",
+      "module": "file"
+    },
+    {
+      "id": "create_tables",
+      "type": "function",
+      "file_path": "price negotiation\\connect_database.py"
+    },
+    {
+      "id": "insert_product_data",
+      "type": "function",
+      "file_path": "price negotiation\\connect_database.py"
+    },
+    {
+      "id": "register_account",
+      "type": "function",
+      "file_path": "price negotiation\\connect_database.py"
+    },
+    {
+      "id": "customer_table",
+      "type": "function",
+      "file_path": "price negotiation\\connect_database.py"
+    },
+    {
+      "id": "order_data",
+      "type": "function",
+      "file_path": "price negotiation\\connect_database.py"
+    },
+    {
+      "id": "get_name",
+      "type": "function",
+      "file_path": "price negotiation\\connect_database.py"
+    },
+    {
+      "id": "get_product_id",
+      "type": "function",
+      "file_path": "price negotiation\\connect_database.py"
+    },
+    {
+      "id": "session.execute",
+      "type": "external",
+      "module": "session"
+    },
+    {
+      "id": "hexdigest",
+      "type": "external",
+      "module": "hexdigest"
+    },
+    {
+      "id": "hashlib.sha256",
+      "type": "external",
+      "module": "hashlib"
+    },
+    {
+      "id": "password.encode",
+      "type": "external",
+      "module": "password"
+    },
+    {
+      "id": "json.loads",
+      "type": "external",
+      "module": "json"
+    },
+    {
+      "id": "datetime.now",
+      "type": "external",
+      "module": "datetime"
+    },
+    {
+      "id": "entry.items",
+      "type": "external",
+      "module": "entry"
+    },
+    {
+      "id": "print",
+      "type": "external"
+    }
+  ],
+  "edges": [
+    {
+      "source": "home",
+      "target": "app.route"
+    },
+    {
+      "source": "home",
+      "target": "render_template"
+    },
+    {
+      "source": "start",
+      "target": "app.route"
+    },
+    {
+      "source": "start",
+      "target": "render_template"
+    },
+    {
+      "source": "login",
+      "target": "app.route"
+    },
+    {
+      "source": "login",
+      "target": "render_template"
+    },
+    {
+      "source": "login",
+      "target": "strip"
+    },
+    {
+      "source": "login",
+      "target": "connect_database.get_name"
+    },
+    {
+      "source": "login",
+      "target": "connect_database.login"
+    },
+    {
+      "source": "register",
+      "target": "app.route"
+    },
+    {
+      "source": "register",
+      "target": "render_template"
+    },
+    {
+      "source": "register",
+      "target": "strip"
+    },
+    {
+      "source": "register",
+      "target": "print"
+    },
+    {
+      "source": "register",
+      "target": "connect_database.register_account"
+    },
+    {
+      "source": "aboutus",
+      "target": "app.route"
+    },
+    {
+      "source": "aboutus",
+      "target": "render_template"
+    },
+    {
+      "source": "contact",
+      "target": "app.route"
+    },
+    {
+      "source": "contact",
+      "target": "render_template"
+    },
+    {
+      "source": "shop",
+      "target": "app.route"
+    },
+    {
+      "source": "shop",
+      "target": "render_template"
+    },
+    {
+      "source": "cart",
+      "target": "app.route"
+    },
+    {
+      "source": "cart",
+      "target": "render_template"
+    },
+    {
+      "source": "product",
+      "target": "app.route"
+    },
+    {
+      "source": "product",
+      "target": "render_template"
+    },
+    {
+      "source": "wishlist",
+      "target": "app.route"
+    },
+    {
+      "source": "wishlist",
+      "target": "render_template"
+    },
+    {
+      "source": "webhook",
+      "target": "app.route"
+    },
+    {
+      "source": "webhook",
+      "target": "request.get_json"
+    },
+    {
+      "source": "webhook",
+      "target": "req.get"
+    },
+    {
+      "source": "webhook",
+      "target": "get"
+    },
+    {
+      "source": "webhook",
+      "target": "fulfillment_response.get"
+    },
+    {
+      "source": "webhook",
+      "target": "conversations.append"
+    },
+    {
+      "source": "webhook",
+      "target": "print"
+    },
+    {
+      "source": "webhook",
+      "target": "jsonify"
+    },
+    {
+      "source": "webhook",
+      "target": "parameters.get"
+    },
+    {
+      "source": "webhook",
+      "target": "sum"
+    },
+    {
+      "source": "webhook",
+      "target": "join"
+    },
+    {
+      "source": "webhook",
+      "target": "connect_database.customer_table"
+    },
+    {
+      "source": "webhook",
+      "target": "int"
+    },
+    {
+      "source": "webhook",
+      "target": "chatbot.get_price"
+    },
+    {
+      "source": "webhook",
+      "target": "chatbot.perform_negotiation"
+    },
+    {
+      "source": "webhook",
+      "target": "products_list.clear"
+    },
+    {
+      "source": "webhook",
+      "target": "open"
+    },
+    {
+      "source": "webhook",
+      "target": "json.dump"
+    },
+    {
+      "source": "webhook",
+      "target": "file.read"
+    },
+    {
+      "source": "webhook",
+      "target": "zip"
+    },
+    {
+      "source": "webhook",
+      "target": "req_data.get"
+    },
+    {
+      "source": "webhook",
+      "target": "percentage.strip"
+    },
+    {
+      "source": "webhook",
+      "target": "type"
+    },
+    {
+      "source": "webhook",
+      "target": "connect_database.get_product_id"
+    },
+    {
+      "source": "webhook",
+      "target": "isinstance"
+    },
+    {
+      "source": "webhook",
+      "target": "products_list.append"
+    },
+    {
+      "source": "webhook",
+      "target": "len"
+    },
+    {
+      "source": "__main__",
+      "target": "app.run"
+    },
+    {
+      "source": "get_price",
+      "target": "print"
+    },
+    {
+      "source": "get_price",
+      "target": "type"
+    },
+    {
+      "source": "perform_negotiation",
+      "target": "int"
+    },
+    {
+      "source": "perform_negotiation",
+      "target": "print"
+    },
+    {
+      "source": "perform_negotiation",
+      "target": "len"
+    },
+    {
+      "source": "perform_negotiation",
+      "target": "open"
+    },
+    {
+      "source": "perform_negotiation",
+      "target": "range"
+    },
+    {
+      "source": "perform_negotiation",
+      "target": "file.write"
+    },
+    {
+      "source": "perform_negotiation",
+      "target": "file.read"
+    },
+    {
+      "source": "perform_negotiation",
+      "target": "str"
+    },
+    {
+      "source": "__main__",
+      "target": "perform_negotiation"
+    },
+    {
+      "source": "create_tables",
+      "target": "session.execute"
+    },
+    {
+      "source": "create_tables",
+      "target": "print"
+    },
+    {
+      "source": "insert_product_data",
+      "target": "print"
+    },
+    {
+      "source": "insert_product_data",
+      "target": "session.execute"
+    },
+    {
+      "source": "register_account",
+      "target": "hexdigest"
+    },
+    {
+      "source": "register_account",
+      "target": "session.execute"
+    },
+    {
+      "source": "register_account",
+      "target": "print"
+    },
+    {
+      "source": "register_account",
+      "target": "hashlib.sha256"
+    },
+    {
+      "source": "register_account",
+      "target": "password.encode"
+    },
+    {
+      "source": "login",
+      "target": "hexdigest"
+    },
+    {
+      "source": "login",
+      "target": "session.execute"
+    },
+    {
+      "source": "login",
+      "target": "hashlib.sha256"
+    },
+    {
+      "source": "login",
+      "target": "password.encode"
+    },
+    {
+      "source": "customer_table",
+      "target": "json.loads"
+    },
+    {
+      "source": "customer_table",
+      "target": "session.execute"
+    },
+    {
+      "source": "customer_table",
+      "target": "datetime.now"
+    },
+    {
+      "source": "customer_table",
+      "target": "entry.items"
+    },
+    {
+      "source": "get_name",
+      "target": "session.execute"
+    },
+    {
+      "source": "get_product_id",
+      "target": "session.execute"
+    },
+    {
+      "source": "__main__",
+      "target": "session.execute"
+    },
+    {
+      "source": "__main__",
+      "target": "print"
+    },
+    {
+      "source": "__main__",
+      "target": "get_name"
+    }
+  ],
+  "stats": {
+    "total_languages": 8,
+    "total_nodes": 55,
+    "total_edges": 87,
+    "functions": 20,
+    "classes": 0,
+    "methods": 0,
+    "external_calls": 34
+  }
+}
