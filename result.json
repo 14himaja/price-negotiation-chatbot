@@ -1,0 +1,3412 @@
+{
+  "frameworks_detected": [
+    "flask"
+  ],
+  "web_project_detected": true,
+  "folder_structure": {
+    "name": "price-negotiation-main",
+    "path": "price-negotiation-main",
+    "type": "dir",
+    "children": [
+      {
+        "name": "price negotiation",
+        "path": "price negotiation",
+        "type": "dir",
+        "children": [
+          {
+            "name": "dataset",
+            "path": "price negotiation\\dataset",
+            "type": "dir",
+            "children": [
+              {
+                "name": "entities",
+                "path": "price negotiation\\dataset\\entities",
+                "type": "dir",
+                "children": [
+                  {
+                    "name": "product.json",
+                    "path": "price negotiation\\dataset\\entities\\product.json",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "product_entries_en.json",
+                    "path": "price negotiation\\dataset\\entities\\product_entries_en.json",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "intents",
+                "path": "price negotiation\\dataset\\intents",
+                "type": "dir",
+                "children": [
+                  {
+                    "name": "Default Fallback Intent.json",
+                    "path": "price negotiation\\dataset\\intents\\Default Fallback Intent.json",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "Default Welcome Intent.json",
+                    "path": "price negotiation\\dataset\\intents\\Default Welcome Intent.json",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "Default Welcome Intent_usersays_en.json",
+                    "path": "price negotiation\\dataset\\intents\\Default Welcome Intent_usersays_en.json",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "negotiation.json",
+                    "path": "price negotiation\\dataset\\intents\\negotiation.json",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "negotiation_usersays_en.json",
+                    "path": "price negotiation\\dataset\\intents\\negotiation_usersays_en.json",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "new.order.json",
+                    "path": "price negotiation\\dataset\\intents\\new.order.json",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "new.order_usersays_en.json",
+                    "path": "price negotiation\\dataset\\intents\\new.order_usersays_en.json",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "order.add-context_ ongoing-order.json",
+                    "path": "price negotiation\\dataset\\intents\\order.add-context_ ongoing-order.json",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "order.add-context_ ongoing-order_usersays_en.json",
+                    "path": "price negotiation\\dataset\\intents\\order.add-context_ ongoing-order_usersays_en.json",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "order.complete-context_ ongoing-order.json",
+                    "path": "price negotiation\\dataset\\intents\\order.complete-context_ ongoing-order.json",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "order.complete-context_ ongoing-order_usersays_en.json",
+                    "path": "price negotiation\\dataset\\intents\\order.complete-context_ ongoing-order_usersays_en.json",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "order.remove-context_ ongoing-order.json",
+                    "path": "price negotiation\\dataset\\intents\\order.remove-context_ ongoing-order.json",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "order.remove-context_ ongoing-order_usersays_en.json",
+                    "path": "price negotiation\\dataset\\intents\\order.remove-context_ ongoing-order_usersays_en.json",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "agent.json",
+                "path": "price negotiation\\dataset\\agent.json",
+                "type": "file",
+                "children": null
+              },
+              {
+                "name": "package.json",
+                "path": "price negotiation\\dataset\\package.json",
+                "type": "file",
+                "children": null
+              }
+            ]
+          },
+          {
+            "name": "DOCUMENTATION",
+            "path": "price negotiation\\DOCUMENTATION",
+            "type": "dir",
+            "children": [
+              {
+                "name": "docs",
+                "path": "price negotiation\\DOCUMENTATION\\docs",
+                "type": "dir",
+                "children": [
+                  {
+                    "name": "LLD_UGV.docx",
+                    "path": "price negotiation\\DOCUMENTATION\\docs\\LLD_UGV.docx",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "~$LD_UGV.docx",
+                    "path": "price negotiation\\DOCUMENTATION\\docs\\~$LD_UGV.docx",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "Architecture.docx",
+                "path": "price negotiation\\DOCUMENTATION\\Architecture.docx",
+                "type": "file",
+                "children": null
+              },
+              {
+                "name": "HLD.docx",
+                "path": "price negotiation\\DOCUMENTATION\\HLD.docx",
+                "type": "file",
+                "children": null
+              },
+              {
+                "name": "LLD.docx",
+                "path": "price negotiation\\DOCUMENTATION\\LLD.docx",
+                "type": "file",
+                "children": null
+              },
+              {
+                "name": "wireframe.docx",
+                "path": "price negotiation\\DOCUMENTATION\\wireframe.docx",
+                "type": "file",
+                "children": null
+              },
+              {
+                "name": "~$cument.docx",
+                "path": "price negotiation\\DOCUMENTATION\\~$cument.docx",
+                "type": "file",
+                "children": null
+              },
+              {
+                "name": "~$DUSTRIAL TRAINING REPORT.docx",
+                "path": "price negotiation\\DOCUMENTATION\\~$DUSTRIAL TRAINING REPORT.docx",
+                "type": "file",
+                "children": null
+              }
+            ]
+          },
+          {
+            "name": "static",
+            "path": "price negotiation\\static",
+            "type": "dir",
+            "children": [
+              {
+                "name": "css",
+                "path": "price negotiation\\static\\css",
+                "type": "dir",
+                "children": [
+                  {
+                    "name": "images",
+                    "path": "price negotiation\\static\\css\\images",
+                    "type": "dir",
+                    "children": [
+                      {
+                        "name": "ui-bg_glass_75_d0e5f5_1x400.png",
+                        "path": "price negotiation\\static\\css\\images\\ui-bg_glass_75_d0e5f5_1x400.png",
+                        "type": "file",
+                        "children": null
+                      },
+                      {
+                        "name": "ui-bg_glass_85_dfeffc_1x400.png",
+                        "path": "price negotiation\\static\\css\\images\\ui-bg_glass_85_dfeffc_1x400.png",
+                        "type": "file",
+                        "children": null
+                      },
+                      {
+                        "name": "ui-bg_glass_95_fef1ec_1x400.png",
+                        "path": "price negotiation\\static\\css\\images\\ui-bg_glass_95_fef1ec_1x400.png",
+                        "type": "file",
+                        "children": null
+                      },
+                      {
+                        "name": "ui-bg_gloss-wave_55_5c9ccc_500x100.png",
+                        "path": "price negotiation\\static\\css\\images\\ui-bg_gloss-wave_55_5c9ccc_500x100.png",
+                        "type": "file",
+                        "children": null
+                      },
+                      {
+                        "name": "ui-bg_inset-hard_100_f5f8f9_1x100.png",
+                        "path": "price negotiation\\static\\css\\images\\ui-bg_inset-hard_100_f5f8f9_1x100.png",
+                        "type": "file",
+                        "children": null
+                      },
+                      {
+                        "name": "ui-bg_inset-hard_100_fcfdfd_1x100.png",
+                        "path": "price negotiation\\static\\css\\images\\ui-bg_inset-hard_100_fcfdfd_1x100.png",
+                        "type": "file",
+                        "children": null
+                      },
+                      {
+                        "name": "ui-icons_217bc0_256x240.png",
+                        "path": "price negotiation\\static\\css\\images\\ui-icons_217bc0_256x240.png",
+                        "type": "file",
+                        "children": null
+                      },
+                      {
+                        "name": "ui-icons_2e83ff_256x240.png",
+                        "path": "price negotiation\\static\\css\\images\\ui-icons_2e83ff_256x240.png",
+                        "type": "file",
+                        "children": null
+                      },
+                      {
+                        "name": "ui-icons_469bdd_256x240.png",
+                        "path": "price negotiation\\static\\css\\images\\ui-icons_469bdd_256x240.png",
+                        "type": "file",
+                        "children": null
+                      },
+                      {
+                        "name": "ui-icons_6da8d5_256x240.png",
+                        "path": "price negotiation\\static\\css\\images\\ui-icons_6da8d5_256x240.png",
+                        "type": "file",
+                        "children": null
+                      },
+                      {
+                        "name": "ui-icons_cd0a0a_256x240.png",
+                        "path": "price negotiation\\static\\css\\images\\ui-icons_cd0a0a_256x240.png",
+                        "type": "file",
+                        "children": null
+                      },
+                      {
+                        "name": "ui-icons_d8e7f3_256x240.png",
+                        "path": "price negotiation\\static\\css\\images\\ui-icons_d8e7f3_256x240.png",
+                        "type": "file",
+                        "children": null
+                      },
+                      {
+                        "name": "ui-icons_f9bd01_256x240.png",
+                        "path": "price negotiation\\static\\css\\images\\ui-icons_f9bd01_256x240.png",
+                        "type": "file",
+                        "children": null
+                      }
+                    ]
+                  },
+                  {
+                    "name": "animate.css",
+                    "path": "price negotiation\\static\\css\\animate.css",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "bootstrap.min.css",
+                    "path": "price negotiation\\static\\css\\bootstrap.min.css",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "font-awesome.min.css",
+                    "path": "price negotiation\\static\\css\\font-awesome.min.css",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "fontawesome-stars.css",
+                    "path": "price negotiation\\static\\css\\fontawesome-stars.css",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "helper.css",
+                    "path": "price negotiation\\static\\css\\helper.css",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "jquery-ui.min.css",
+                    "path": "price negotiation\\static\\css\\jquery-ui.min.css",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "magnific-popup.css",
+                    "path": "price negotiation\\static\\css\\magnific-popup.css",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "material-design-iconic-font.min.css",
+                    "path": "price negotiation\\static\\css\\material-design-iconic-font.min.css",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "meanmenu.css",
+                    "path": "price negotiation\\static\\css\\meanmenu.css",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "nice-select.css",
+                    "path": "price negotiation\\static\\css\\nice-select.css",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "owl.carousel.min.css",
+                    "path": "price negotiation\\static\\css\\owl.carousel.min.css",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "owl.video.play.png",
+                    "path": "price negotiation\\static\\css\\owl.video.play.png",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "responsive.css",
+                    "path": "price negotiation\\static\\css\\responsive.css",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "slick.css",
+                    "path": "price negotiation\\static\\css\\slick.css",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "venobox.css",
+                    "path": "price negotiation\\static\\css\\venobox.css",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "fonts",
+                "path": "price negotiation\\static\\fonts",
+                "type": "dir",
+                "children": [
+                  {
+                    "name": "fontawesome-webfont3e6e.svg",
+                    "path": "price negotiation\\static\\fonts\\fontawesome-webfont3e6e.svg",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "images",
+                "path": "price negotiation\\static\\images",
+                "type": "dir",
+                "children": [
+                  {
+                    "name": "about-us",
+                    "path": "price negotiation\\static\\images\\about-us",
+                    "type": "dir",
+                    "children": [
+                      {
+                        "name": "icon",
+                        "path": "price negotiation\\static\\images\\about-us\\icon",
+                        "type": "dir",
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "name": "banner",
+                    "path": "price negotiation\\static\\images\\banner",
+                    "type": "dir",
+                    "children": []
+                  },
+                  {
+                    "name": "bg-banner",
+                    "path": "price negotiation\\static\\images\\bg-banner",
+                    "type": "dir",
+                    "children": []
+                  },
+                  {
+                    "name": "blog-banner",
+                    "path": "price negotiation\\static\\images\\blog-banner",
+                    "type": "dir",
+                    "children": [
+                      {
+                        "name": "large-size",
+                        "path": "price negotiation\\static\\images\\blog-banner\\large-size",
+                        "type": "dir",
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "name": "featured-product",
+                    "path": "price negotiation\\static\\images\\featured-product",
+                    "type": "dir",
+                    "children": []
+                  },
+                  {
+                    "name": "menu",
+                    "path": "price negotiation\\static\\images\\menu",
+                    "type": "dir",
+                    "children": [
+                      {
+                        "name": "flag-icon",
+                        "path": "price negotiation\\static\\images\\menu\\flag-icon",
+                        "type": "dir",
+                        "children": []
+                      },
+                      {
+                        "name": "logo",
+                        "path": "price negotiation\\static\\images\\menu\\logo",
+                        "type": "dir",
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "name": "payment",
+                    "path": "price negotiation\\static\\images\\payment",
+                    "type": "dir",
+                    "children": []
+                  },
+                  {
+                    "name": "product",
+                    "path": "price negotiation\\static\\images\\product",
+                    "type": "dir",
+                    "children": [
+                      {
+                        "name": "large-size",
+                        "path": "price negotiation\\static\\images\\product\\large-size",
+                        "type": "dir",
+                        "children": []
+                      },
+                      {
+                        "name": "small-size",
+                        "path": "price negotiation\\static\\images\\product\\small-size",
+                        "type": "dir",
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "name": "product-details",
+                    "path": "price negotiation\\static\\images\\product-details",
+                    "type": "dir",
+                    "children": []
+                  },
+                  {
+                    "name": "shipping-icon",
+                    "path": "price negotiation\\static\\images\\shipping-icon",
+                    "type": "dir",
+                    "children": []
+                  },
+                  {
+                    "name": "slider",
+                    "path": "price negotiation\\static\\images\\slider",
+                    "type": "dir",
+                    "children": [
+                      {
+                        "name": "10.jpg",
+                        "path": "price negotiation\\static\\images\\slider\\10.jpg",
+                        "type": "file",
+                        "children": null
+                      },
+                      {
+                        "name": "11.jpg",
+                        "path": "price negotiation\\static\\images\\slider\\11.jpg",
+                        "type": "file",
+                        "children": null
+                      },
+                      {
+                        "name": "12.jpg",
+                        "path": "price negotiation\\static\\images\\slider\\12.jpg",
+                        "type": "file",
+                        "children": null
+                      }
+                    ]
+                  },
+                  {
+                    "name": "static-top",
+                    "path": "price negotiation\\static\\images\\static-top",
+                    "type": "dir",
+                    "children": []
+                  },
+                  {
+                    "name": "team",
+                    "path": "price negotiation\\static\\images\\team",
+                    "type": "dir",
+                    "children": []
+                  },
+                  {
+                    "name": "wishlist-thumb",
+                    "path": "price negotiation\\static\\images\\wishlist-thumb",
+                    "type": "dir",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "name": "js",
+                "path": "price negotiation\\static\\js",
+                "type": "dir",
+                "children": [
+                  {
+                    "name": "vendor",
+                    "path": "price negotiation\\static\\js\\vendor",
+                    "type": "dir",
+                    "children": [
+                      {
+                        "name": "jquery-1.12.4.min.js",
+                        "path": "price negotiation\\static\\js\\vendor\\jquery-1.12.4.min.js",
+                        "type": "file",
+                        "children": null
+                      },
+                      {
+                        "name": "modernizr-2.8.3.min.js",
+                        "path": "price negotiation\\static\\js\\vendor\\modernizr-2.8.3.min.js",
+                        "type": "file",
+                        "children": null
+                      },
+                      {
+                        "name": "popper.min.js",
+                        "path": "price negotiation\\static\\js\\vendor\\popper.min.js",
+                        "type": "file",
+                        "children": null
+                      }
+                    ]
+                  },
+                  {
+                    "name": "ajax-mail.js",
+                    "path": "price negotiation\\static\\js\\ajax-mail.js",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "bootstrap.min.js",
+                    "path": "price negotiation\\static\\js\\bootstrap.min.js",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "imagesloaded.pkgd.min.js",
+                    "path": "price negotiation\\static\\js\\imagesloaded.pkgd.min.js",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "isotope.pkgd.min.js",
+                    "path": "price negotiation\\static\\js\\isotope.pkgd.min.js",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "jquery-ui.min.js",
+                    "path": "price negotiation\\static\\js\\jquery-ui.min.js",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "jquery.barrating.min.js",
+                    "path": "price negotiation\\static\\js\\jquery.barrating.min.js",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "jquery.countdown.min.js",
+                    "path": "price negotiation\\static\\js\\jquery.countdown.min.js",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "jquery.counterup.min.js",
+                    "path": "price negotiation\\static\\js\\jquery.counterup.min.js",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "jquery.magnific-popup.min.js",
+                    "path": "price negotiation\\static\\js\\jquery.magnific-popup.min.js",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "jquery.meanmenu.min.js",
+                    "path": "price negotiation\\static\\js\\jquery.meanmenu.min.js",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "jquery.mixitup.min.js",
+                    "path": "price negotiation\\static\\js\\jquery.mixitup.min.js",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "jquery.nice-select.min.js",
+                    "path": "price negotiation\\static\\js\\jquery.nice-select.min.js",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "main.js",
+                    "path": "price negotiation\\static\\js\\main.js",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "owl.carousel.min.js",
+                    "path": "price negotiation\\static\\js\\owl.carousel.min.js",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "scrollUp.min.js",
+                    "path": "price negotiation\\static\\js\\scrollUp.min.js",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "slick.min.js",
+                    "path": "price negotiation\\static\\js\\slick.min.js",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "venobox.min.js",
+                    "path": "price negotiation\\static\\js\\venobox.min.js",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "waypoints.min.js",
+                    "path": "price negotiation\\static\\js\\waypoints.min.js",
+                    "type": "file",
+                    "children": null
+                  },
+                  {
+                    "name": "wow.min.js",
+                    "path": "price negotiation\\static\\js\\wow.min.js",
+                    "type": "file",
+                    "children": null
+                  }
+                ]
+              },
+              {
+                "name": "bot.css",
+                "path": "price negotiation\\static\\bot.css",
+                "type": "file",
+                "children": null
+              },
+              {
+                "name": "bot.js",
+                "path": "price negotiation\\static\\bot.js",
+                "type": "file",
+                "children": null
+              },
+              {
+                "name": "style.css",
+                "path": "price negotiation\\static\\style.css",
+                "type": "file",
+                "children": null
+              },
+              {
+                "name": "theia-sticky-sidebar",
+                "path": "price negotiation\\static\\theia-sticky-sidebar",
+                "type": "file",
+                "children": null
+              }
+            ]
+          },
+          {
+            "name": "templates",
+            "path": "price negotiation\\templates",
+            "type": "dir",
+            "children": [
+              {
+                "name": "about-us.html",
+                "path": "price negotiation\\templates\\about-us.html",
+                "type": "file",
+                "children": null
+              },
+              {
+                "name": "chatbot.html",
+                "path": "price negotiation\\templates\\chatbot.html",
+                "type": "file",
+                "children": null
+              },
+              {
+                "name": "contact.html",
+                "path": "price negotiation\\templates\\contact.html",
+                "type": "file",
+                "children": null
+              },
+              {
+                "name": "index.html",
+                "path": "price negotiation\\templates\\index.html",
+                "type": "file",
+                "children": null
+              },
+              {
+                "name": "login-register.html",
+                "path": "price negotiation\\templates\\login-register.html",
+                "type": "file",
+                "children": null
+              },
+              {
+                "name": "shop-3-column.html",
+                "path": "price negotiation\\templates\\shop-3-column.html",
+                "type": "file",
+                "children": null
+              },
+              {
+                "name": "shopping-cart.html",
+                "path": "price negotiation\\templates\\shopping-cart.html",
+                "type": "file",
+                "children": null
+              },
+              {
+                "name": "single-product.html",
+                "path": "price negotiation\\templates\\single-product.html",
+                "type": "file",
+                "children": null
+              },
+              {
+                "name": "wishlist.html",
+                "path": "price negotiation\\templates\\wishlist.html",
+                "type": "file",
+                "children": null
+              }
+            ]
+          },
+          {
+            "name": "app.py",
+            "path": "price negotiation\\app.py",
+            "type": "file",
+            "children": null
+          },
+          {
+            "name": "chatbot.py",
+            "path": "price negotiation\\chatbot.py",
+            "type": "file",
+            "children": null
+          },
+          {
+            "name": "connect_database.py",
+            "path": "price negotiation\\connect_database.py",
+            "type": "file",
+            "children": null
+          },
+          {
+            "name": "conversation_data.json",
+            "path": "price negotiation\\conversation_data.json",
+            "type": "file",
+            "children": null
+          },
+          {
+            "name": "iter.txt",
+            "path": "price negotiation\\iter.txt",
+            "type": "file",
+            "children": null
+          },
+          {
+            "name": "Limupa Database-token.json",
+            "path": "price negotiation\\Limupa Database-token.json",
+            "type": "file",
+            "children": null
+          },
+          {
+            "name": "login.py",
+            "path": "price negotiation\\login.py",
+            "type": "file",
+            "children": null
+          },
+          {
+            "name": "requirements.txt",
+            "path": "price negotiation\\requirements.txt",
+            "type": "file",
+            "children": null
+          }
+        ]
+      },
+      {
+        "name": "Architecture.docx",
+        "path": "Architecture.docx",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "document.docx",
+        "path": "document.docx",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "HLD.docx",
+        "path": "HLD.docx",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "INDUSTRIAL TRAINING REPORT.docx",
+        "path": "INDUSTRIAL TRAINING REPORT.docx",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "LLD.docx",
+        "path": "LLD.docx",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "README.md",
+        "path": "README.md",
+        "type": "file",
+        "children": null
+      },
+      {
+        "name": "wireframe.docx",
+        "path": "wireframe.docx",
+        "type": "file",
+        "children": null
+      }
+    ]
+  },
+  "file_summaries": [
+    {
+      "path": "Architecture.docx",
+      "size_bytes": 78497,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "**Document Type**: DOCX (501 words)\n**Content Preview**: Architecture Design Machine Learning NLP Price Negotiation Chatbot Sarampenta Praveen Contents Abstract ………………………………………………………........... Introduction ……………………………………………………. Why this Architecture Design Document?………. Architecture …………………………………………………… Architecture Design ………………………………………….. Data Collection …………………………………….. Data Description …………………………………… Components ……………………………………….. State management ………………………………… Routing ……………………………………………… Styling ………………………………………………. Abstract: This project focuses on the development of a Machine Learning Natural Language Processing (NLP) Price Negotiation Chatbot, employing various technologies to enhance its functionality. The chatbot utilizes Dialogflow as an interface for seamless communication between the backend and frontend, providing a user-friendly experience. The Cassandra Database is employed to efficiently store login details, track product availability, and preserve negotiated prices and entire conversation histories. The backend of the chatbot is powered by Python Flask, ensuring robust and scalable performance. To facilitate accessibility across devices, NGROK is employed to run the chatbot as an HTTPS server. This setup allows users to engage in price negotiations and product inquiries effortlessly, while also enabling the system to store and retrieve pertinent information for a streamlined user experience. The amalgamation of these technologies forms a comprehensive solution for an intelligent, efficient, and adaptable price negot..."
+    },
+    {
+      "path": "document.docx",
+      "size_bytes": 1616719,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "**Document Type**: DOCX (2595 words)\n**Detected Type**: Report/Analysis\n**Content Preview**: Machine Learning NLP Price Negotiation Chatbot CONTEXT Abstract: This project focuses on the development of a Machine Learning Natural Language Processing (NLP) Price Negotiation Chatbot, employing various technologies to enhance its functionality. The chatbot utilizes Dialogflow as an interface for seamless communication between the backend and frontend, providing a user-friendly experience. The Cassandra Database is employed to efficiently store login details, track product availability, and preserve negotiated prices and entire conversation histories. The backend of the chatbot is powered by Python Flask, ensuring robust and scalable performance. To facilitate accessibility across devices, NGROK is employed to run the chatbot as an HTTPS server. This setup allows users to engage in price negotiations and product inquiries effortlessly, while also enabling the system to store and retrieve pertinent information for a streamlined user experience. The amalgamation of these technologies forms a comprehensive solution for an intelligent, efficient, and adaptable price negotiation Chatbot. Introduction: This project introduces a Machine Learning Natural Language Processing (NLP) Price Negotiation Chatbot designed to facilitate seamless and intelligent communication between users and an e-commerce platform. Leveraging the power of Dialogflow for intuitive interactions, Cassandra Database for efficient data storage, and Python Flask for a robust backend, the chatbot enables users t..."
+    },
+    {
+      "path": "HLD.docx",
+      "size_bytes": 80386,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "**Document Type**: DOCX (1166 words)\n**Detected Type**: Report/Analysis\n**Content Preview**: Machine Learning NLP Price Negotiation Chatbot High Level Design Documentation (HLD) Project for: - iNeuron (Machine Learning NLP Price Negotiation Chatbot) By:- - Sarampenta Praveen Content Abstract Introduction Why this High Level Document (HLD)? Scope Description Problem Perspective Problem Statement Proposed Solution Solution Improvement Requirements Requirements Tools / Software requirements Data requirements Constraints Assumptions Design flow Logging & Error Handling Performance Evaluation Page Load Time Response Time Error Rate Mobile Performance Conclusion Abstract: This project focuses on the development of a Machine Learning Natural Language Processing (NLP) Price Negotiation Chatbot, employing various technologies to enhance its functionality. The chatbot utilizes Dialogflow as an interface for seamless communication between the backend and frontend, providing a user-friendly experience. The Cassandra Database is employed to efficiently store login details, track product availability, and preserve negotiated prices and entire conversation histories. The backend of the chatbot is powered by Python Flask, ensuring robust and scalable performance. To facilitate accessibility across devices, NGROK is employed to run the chatbot as an HTTPS server. This setup allows users to engage in price negotiations and product inquiries effortlessly, while also enabling the system to store and retrieve pertinent information for a streamlined user experience. The amalgamation of th..."
+    },
+    {
+      "path": "INDUSTRIAL TRAINING REPORT.docx",
+      "size_bytes": 1653408,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "**Document Type**: DOCX (2495 words)\n**Detected Type**: Report/Analysis\n**Content Preview**: A PROJECT REPORT ON “MACHINE LEARNING NLP PRICE NEGOTIATION CHABOT” Done By SARAMPENTA PRAVEEN CONTEXT Abstract: This project focuses on the development of a Machine Learning Natural Language Processing (NLP) Price Negotiation Chatbot, employing various technologies to enhance its functionality. The chatbot utilizes Dialogflow as an interface for seamless communication between the backend and frontend, providing a user-friendly experience. The Cassandra Database is employed to efficiently store login details, track product availability, and preserve negotiated prices and entire conversation histories. The backend of the chatbot is powered by Python Flask, ensuring robust and scalable performance. To facilitate accessibility across devices, NGROK is employed to run the chatbot as an HTTPS server. This setup allows users to engage in price negotiations and product inquiries effortlessly, while also enabling the system to store and retrieve pertinent information for a streamlined user experience. The amalgamation of these technologies forms a comprehensive solution for an intelligent, efficient, and adaptable price negotiation Chatbot. Introduction: This project introduces a Machine Learning Natural Language Processing (NLP) Price Negotiation Chatbot designed to facilitate seamless and intelligent communication between users and an e-commerce platform. Leveraging the power of Dialogflow for intuitive interactions, Cassandra Database for efficient data storage, and Python Flask f..."
+    },
+    {
+      "path": "LLD.docx",
+      "size_bytes": 113168,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "**Document Type**: DOCX (663 words)\n**Detected Type**: Report/Analysis\n**Content Preview**: Machine Learning NLP Price Negotiation Chatbot Low Level Design Documentation (LLD) Project for: - iNeuron (Machine Learning NLP Price Negotiation Chatbot) By:- - Sarampenta Praveen Context Abstract Introduction Importance of High Level Document (LLD)? Scope Architecture Architecture Design User Interface (UI) flow Tools / Software used Data Handling Error Handling Conclusion Abstract: This project focuses on the development of a Machine Learning Natural Language Processing (NLP) Price Negotiation Chatbot, employing various technologies to enhance its functionality. The chatbot utilizes Dialogflow as an interface for seamless communication between the backend and frontend, providing a user-friendly experience. The Cassandra Database is employed to efficiently store login details, track product availability, and preserve negotiated prices and entire conversation histories. The backend of the chatbot is powered by Python Flask, ensuring robust and scalable performance. To facilitate accessibility across devices, NGROK is employed to run the chatbot as an HTTPS server. This setup allows users to engage in price negotiations and product inquiries effortlessly, while also enabling the system to store and retrieve pertinent information for a streamlined user experience. The amalgamation of these technologies forms a comprehensive solution for an intelligent, efficient, and adaptable price negotiation Chatbot. Introduction: This project introduces a Machine Learning Natural Language..."
+    },
+    {
+      "path": "Presentation.pptx",
+      "size_bytes": 1530976,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\app.py",
+      "size_bytes": 9698,
+      "lines": 260,
+      "imports": [
+        "flask.Flask",
+        "flask.render_template",
+        "flask.request",
+        "flask.jsonify",
+        "connect_database",
+        "json",
+        "chatbot"
+      ],
+      "classes": [],
+      "functions": [
+        "home",
+        "start",
+        "login",
+        "register",
+        "aboutus",
+        "contact",
+        "shop",
+        "cart",
+        "product",
+        "wishlist",
+        "webhook"
+      ],
+      "methods": [],
+      "summary": "**Public Functions (11)**:\n  - `home()` [@route]\n  - `start()` [@route]\n  - `login()` [@route]\n  - `register()` [@route]\n  - `aboutus()` [@route]\n  - `contact()` [@route]\n  - `shop()` [@route]\n  - `cart()` [@route]\n  - `product()` [@route]\n  - `wishlist()` [@route]\n  - `webhook()` [@route]\n\n**Imports (7)**: flask.Flask, flask.render_template, flask.request, flask.jsonify, connect_database, json, chatbot\n\n**Technologies**:  Flask web framework\n\n**Global Variables**: app, user, products_list, conversations, total_price, product_prices, price_dict\n\n**Decorators Used**: route\n\n**Stats**:  11 function(s)",
+      "class_details": [],
+      "function_details": [
+        {
+          "name": "home",
+          "docstring": null,
+          "args": [],
+          "decorators": [
+            "route"
+          ],
+          "is_async": false,
+          "is_private": false,
+          "return_type": null
+        },
+        {
+          "name": "start",
+          "docstring": null,
+          "args": [],
+          "decorators": [
+            "route"
+          ],
+          "is_async": false,
+          "is_private": false,
+          "return_type": null
+        },
+        {
+          "name": "login",
+          "docstring": null,
+          "args": [],
+          "decorators": [
+            "route"
+          ],
+          "is_async": false,
+          "is_private": false,
+          "return_type": null
+        },
+        {
+          "name": "register",
+          "docstring": null,
+          "args": [],
+          "decorators": [
+            "route"
+          ],
+          "is_async": false,
+          "is_private": false,
+          "return_type": null
+        },
+        {
+          "name": "aboutus",
+          "docstring": null,
+          "args": [],
+          "decorators": [
+            "route"
+          ],
+          "is_async": false,
+          "is_private": false,
+          "return_type": null
+        },
+        {
+          "name": "contact",
+          "docstring": null,
+          "args": [],
+          "decorators": [
+            "route"
+          ],
+          "is_async": false,
+          "is_private": false,
+          "return_type": null
+        },
+        {
+          "name": "shop",
+          "docstring": null,
+          "args": [],
+          "decorators": [
+            "route"
+          ],
+          "is_async": false,
+          "is_private": false,
+          "return_type": null
+        },
+        {
+          "name": "cart",
+          "docstring": null,
+          "args": [],
+          "decorators": [
+            "route"
+          ],
+          "is_async": false,
+          "is_private": false,
+          "return_type": null
+        },
+        {
+          "name": "product",
+          "docstring": null,
+          "args": [],
+          "decorators": [
+            "route"
+          ],
+          "is_async": false,
+          "is_private": false,
+          "return_type": null
+        },
+        {
+          "name": "wishlist",
+          "docstring": null,
+          "args": [],
+          "decorators": [
+            "route"
+          ],
+          "is_async": false,
+          "is_private": false,
+          "return_type": null
+        },
+        {
+          "name": "webhook",
+          "docstring": null,
+          "args": [],
+          "decorators": [
+            "route"
+          ],
+          "is_async": false,
+          "is_private": false,
+          "return_type": null
+        }
+      ]
+    },
+    {
+      "path": "price negotiation\\chatbot.py",
+      "size_bytes": 2525,
+      "lines": 79,
+      "imports": [],
+      "classes": [],
+      "functions": [
+        "get_price",
+        "perform_negotiation"
+      ],
+      "methods": [],
+      "summary": "**Public Functions (2)**:\n  - `get_price(percent, original_price)`\n  - `perform_negotiation(user_amount, actual_price)`\n\n**Stats**:  2 function(s)",
+      "class_details": [],
+      "function_details": [
+        {
+          "name": "get_price",
+          "docstring": null,
+          "args": [
+            "percent",
+            "original_price"
+          ],
+          "decorators": [],
+          "is_async": false,
+          "is_private": false,
+          "return_type": null
+        },
+        {
+          "name": "perform_negotiation",
+          "docstring": null,
+          "args": [
+            "user_amount",
+            "actual_price"
+          ],
+          "decorators": [],
+          "is_async": false,
+          "is_private": false,
+          "return_type": null
+        }
+      ]
+    },
+    {
+      "path": "price negotiation\\connect_database.py",
+      "size_bytes": 6023,
+      "lines": 205,
+      "imports": [
+        "cassandra.cluster.Cluster",
+        "cassandra.auth.PlainTextAuthProvider",
+        "json",
+        "hashlib",
+        "datetime.datetime"
+      ],
+      "classes": [],
+      "functions": [
+        "create_tables",
+        "insert_product_data",
+        "register_account",
+        "login",
+        "customer_table",
+        "order_data",
+        "get_name",
+        "get_product_id"
+      ],
+      "methods": [],
+      "summary": "**Public Functions (8)**:\n  - `create_tables()`\n  - `insert_product_data()`\n  - `register_account(fname, lname, email, password)`\n  - `login(email, password)`\n  - `customer_table(name, chat)`\n  - `order_data(negotiated_price, product_id, product)`\n  - `get_name(email)`\n  - `get_product_id(product)`\n\n**Imports (5)**: cassandra.cluster.Cluster, cassandra.auth.PlainTextAuthProvider, json, hashlib, datetime.datetime\n\n**Global Variables**: cloud_config, CLIENT_ID, CLIENT_SECRET, auth_provider, cluster, session, keyspace_name\n\n**Stats**:  8 function(s)",
+      "class_details": [],
+      "function_details": [
+        {
+          "name": "create_tables",
+          "docstring": null,
+          "args": [],
+          "decorators": [],
+          "is_async": false,
+          "is_private": false,
+          "return_type": null
+        },
+        {
+          "name": "insert_product_data",
+          "docstring": null,
+          "args": [],
+          "decorators": [],
+          "is_async": false,
+          "is_private": false,
+          "return_type": null
+        },
+        {
+          "name": "register_account",
+          "docstring": null,
+          "args": [
+            "fname",
+            "lname",
+            "email",
+            "password"
+          ],
+          "decorators": [],
+          "is_async": false,
+          "is_private": false,
+          "return_type": null
+        },
+        {
+          "name": "login",
+          "docstring": null,
+          "args": [
+            "email",
+            "password"
+          ],
+          "decorators": [],
+          "is_async": false,
+          "is_private": false,
+          "return_type": null
+        },
+        {
+          "name": "customer_table",
+          "docstring": null,
+          "args": [
+            "name",
+            "chat"
+          ],
+          "decorators": [],
+          "is_async": false,
+          "is_private": false,
+          "return_type": null
+        },
+        {
+          "name": "order_data",
+          "docstring": null,
+          "args": [
+            "negotiated_price",
+            "product_id",
+            "product"
+          ],
+          "decorators": [],
+          "is_async": false,
+          "is_private": false,
+          "return_type": null
+        },
+        {
+          "name": "get_name",
+          "docstring": null,
+          "args": [
+            "email"
+          ],
+          "decorators": [],
+          "is_async": false,
+          "is_private": false,
+          "return_type": null
+        },
+        {
+          "name": "get_product_id",
+          "docstring": null,
+          "args": [
+            "product"
+          ],
+          "decorators": [],
+          "is_async": false,
+          "is_private": false,
+          "return_type": null
+        }
+      ]
+    },
+    {
+      "path": "price negotiation\\conversation_data.json",
+      "size_bytes": 1530,
+      "lines": 1,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "**JSON data** (3 keys): conversation, total_price, products"
+    },
+    {
+      "path": "price negotiation\\dataset\\agent.json",
+      "size_bytes": 1329,
+      "lines": 46,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "**JSON data** (23 keys): description, language, shortDescription, examples, linkToDocs, displayName, disableInteractionLogs, disableStackdriverLogs, googleAssistant, defaultTimezone, webhook, isPrivate, mlMinConfidence, supportedLanguages, enableOnePlatformApi, onePlatformApiVersion, secondaryKey, analyzeQueryTextSentiment, enabledKnowledgeBaseNames, knowledgeServiceConfidenceAdjustment, dialogBuilderMode, baseActionPackagesUrl, enableSpellCorrection"
+    },
+    {
+      "path": "price negotiation\\dataset\\entities\\product.json",
+      "size_bytes": 199,
+      "lines": 9,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "**JSON data** (7 keys): id, name, isOverridable, isEnum, isRegexp, automatedExpansion, allowFuzzyExtraction"
+    },
+    {
+      "path": "price negotiation\\dataset\\entities\\product_entries_en.json",
+      "size_bytes": 3338,
+      "lines": 169,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "**JSON array**:  11 item(s)"
+    },
+    {
+      "path": "price negotiation\\dataset\\intents\\Default Fallback Intent.json",
+      "size_bytes": 1517,
+      "lines": 35,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "**JSON data** (13 keys): id, name, auto, contexts, responses, priority, webhookUsed, webhookForSlotFilling, fallbackIntent, events, conditionalResponses, condition, conditionalFollowupEvents"
+    },
+    {
+      "path": "price negotiation\\dataset\\intents\\Default Welcome Intent.json",
+      "size_bytes": 961,
+      "lines": 41,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "**JSON data** (13 keys): id, name, auto, contexts, responses, priority, webhookUsed, webhookForSlotFilling, fallbackIntent, events, conditionalResponses, condition, conditionalFollowupEvents"
+    },
+    {
+      "path": "price negotiation\\dataset\\intents\\Default Welcome Intent_usersays_en.json",
+      "size_bytes": 3918,
+      "lines": 223,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "**JSON array**:  17 item(s)"
+    },
+    {
+      "path": "price negotiation\\dataset\\intents\\negotiation.json",
+      "size_bytes": 1645,
+      "lines": 66,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "**JSON data** (13 keys): id, name, auto, contexts, responses, priority, webhookUsed, webhookForSlotFilling, fallbackIntent, events, conditionalResponses, condition, conditionalFollowupEvents"
+    },
+    {
+      "path": "price negotiation\\dataset\\intents\\negotiation_usersays_en.json",
+      "size_bytes": 14101,
+      "lines": 686,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "**JSON array**:  32 item(s)"
+    },
+    {
+      "path": "price negotiation\\dataset\\intents\\new.order.json",
+      "size_bytes": 2714,
+      "lines": 42,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "**JSON data** (13 keys): id, name, auto, contexts, responses, priority, webhookUsed, webhookForSlotFilling, fallbackIntent, events, conditionalResponses, condition, conditionalFollowupEvents"
+    },
+    {
+      "path": "price negotiation\\dataset\\intents\\new.order_usersays_en.json",
+      "size_bytes": 2394,
+      "lines": 132,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "**JSON array**:  10 item(s)"
+    },
+    {
+      "path": "price negotiation\\dataset\\intents\\order.add-context_ ongoing-order.json",
+      "size_bytes": 2521,
+      "lines": 81,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "**JSON data** (13 keys): id, name, auto, contexts, responses, priority, webhookUsed, webhookForSlotFilling, fallbackIntent, events, conditionalResponses, condition, conditionalFollowupEvents"
+    },
+    {
+      "path": "price negotiation\\dataset\\intents\\order.add-context_ ongoing-order_usersays_en.json",
+      "size_bytes": 59374,
+      "lines": 2959,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "**JSON array**:  51 item(s)"
+    },
+    {
+      "path": "price negotiation\\dataset\\intents\\order.complete-context_ ongoing-order.json",
+      "size_bytes": 799,
+      "lines": 37,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "**JSON data** (13 keys): id, name, auto, contexts, responses, priority, webhookUsed, webhookForSlotFilling, fallbackIntent, events, conditionalResponses, condition, conditionalFollowupEvents"
+    },
+    {
+      "path": "price negotiation\\dataset\\intents\\order.complete-context_ ongoing-order_usersays_en.json",
+      "size_bytes": 2107,
+      "lines": 119,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "**JSON array**:  9 item(s)"
+    },
+    {
+      "path": "price negotiation\\dataset\\intents\\order.remove-context_ ongoing-order.json",
+      "size_bytes": 2532,
+      "lines": 81,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "**JSON data** (13 keys): id, name, auto, contexts, responses, priority, webhookUsed, webhookForSlotFilling, fallbackIntent, events, conditionalResponses, condition, conditionalFollowupEvents"
+    },
+    {
+      "path": "price negotiation\\dataset\\intents\\order.remove-context_ ongoing-order_usersays_en.json",
+      "size_bytes": 10168,
+      "lines": 521,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "**JSON array**:  13 item(s)"
+    },
+    {
+      "path": "price negotiation\\dataset\\Limupa-ChatBot.zip",
+      "size_bytes": 17038,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\dataset\\package.json",
+      "size_bytes": 24,
+      "lines": 3,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "**JSON data** (1 keys): version"
+    },
+    {
+      "path": "price negotiation\\DOCUMENTATION\\Architecture.docx",
+      "size_bytes": 78497,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "**Document Type**: DOCX (501 words)\n**Content Preview**: Architecture Design Machine Learning NLP Price Negotiation Chatbot Sarampenta Praveen Contents Abstract ………………………………………………………........... Introduction ……………………………………………………. Why this Architecture Design Document?………. Architecture …………………………………………………… Architecture Design ………………………………………….. Data Collection …………………………………….. Data Description …………………………………… Components ……………………………………….. State management ………………………………… Routing ……………………………………………… Styling ………………………………………………. Abstract: This project focuses on the development of a Machine Learning Natural Language Processing (NLP) Price Negotiation Chatbot, employing various technologies to enhance its functionality. The chatbot utilizes Dialogflow as an interface for seamless communication between the backend and frontend, providing a user-friendly experience. The Cassandra Database is employed to efficiently store login details, track product availability, and preserve negotiated prices and entire conversation histories. The backend of the chatbot is powered by Python Flask, ensuring robust and scalable performance. To facilitate accessibility across devices, NGROK is employed to run the chatbot as an HTTPS server. This setup allows users to engage in price negotiations and product inquiries effortlessly, while also enabling the system to store and retrieve pertinent information for a streamlined user experience. The amalgamation of these technologies forms a comprehensive solution for an intelligent, efficient, and adaptable price negot..."
+    },
+    {
+      "path": "price negotiation\\DOCUMENTATION\\complete document",
+      "size_bytes": 1653408,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\DOCUMENTATION\\docs\\Fraud Claim Detection.pptx",
+      "size_bytes": 335830,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\DOCUMENTATION\\docs\\LLD_UGV.docx",
+      "size_bytes": 862353,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "**Document Type**: DOCX (1125 words)\n**Detected Type**: Report/Analysis\n**Content Preview**: Low Level Design (LLD) UGV (Unmanned Ground Vehicle) based Surveillance Revision Number: 1.8 Last date of revision: 02/06/2021 Khushali Shah Amit K Gupta Document Version Control Contents Abstract With high increase in vehicles on the road, problem of traffic congestion and accidents has increased substantially. To overcome these problems, the in-depth analysis of causes such as number of traffic rules followed, is required. Therefore, continuous monitoring of traffic on highways and huge roads is mandatory. An Automatic Traffic Control System can prove to be a solution to above mentioned problems. Automatic Traffic Counter Control can also help in drawing inferences from the recorded data. Introduction Why this Low-Level Design Document? The purpose of this document is to present a detailed description of the Deep EHR System. It will explain the purpose and features of the system, the interfaces of the system, what the system will do, the constraints under which it must operate and how the system will react to external stimuli. This document is intended for both the stakeholders and the developers of the system and will be proposed to the higher management for its approval. The main objective of the project is to predict if a person can get a chronic disease in his/her future based on the EHR. EHR stands for Electronic Health Record, EHR is nothing but a dataset of medical history of the patients. EHRs are a vital part of health IT and can: Contain a patient’s medical histor..."
+    },
+    {
+      "path": "price negotiation\\DOCUMENTATION\\docs\\Low_Level_Design__FoodRecommendatio_v0.3.pdf",
+      "size_bytes": 242873,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\DOCUMENTATION\\docs\\Offer accepted  (2).png",
+      "size_bytes": 205405,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\DOCUMENTATION\\docs\\Price Negotiator Ecommerce Chatbot System.pdf",
+      "size_bytes": 373622,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\DOCUMENTATION\\docs\\UGV_HLD_2.0v.pdf",
+      "size_bytes": 1990411,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\DOCUMENTATION\\docs\\Wireframe_Documentaion_FoodRecommendatio_v0.1.pdf",
+      "size_bytes": 396203,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\DOCUMENTATION\\docs\\~$LD_UGV.docx",
+      "size_bytes": 162,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "Document file (.docx)"
+    },
+    {
+      "path": "price negotiation\\DOCUMENTATION\\HLD.docx",
+      "size_bytes": 80386,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "**Document Type**: DOCX (1166 words)\n**Detected Type**: Report/Analysis\n**Content Preview**: Machine Learning NLP Price Negotiation Chatbot High Level Design Documentation (HLD) Project for: - iNeuron (Machine Learning NLP Price Negotiation Chatbot) By:- - Sarampenta Praveen Content Abstract Introduction Why this High Level Document (HLD)? Scope Description Problem Perspective Problem Statement Proposed Solution Solution Improvement Requirements Requirements Tools / Software requirements Data requirements Constraints Assumptions Design flow Logging & Error Handling Performance Evaluation Page Load Time Response Time Error Rate Mobile Performance Conclusion Abstract: This project focuses on the development of a Machine Learning Natural Language Processing (NLP) Price Negotiation Chatbot, employing various technologies to enhance its functionality. The chatbot utilizes Dialogflow as an interface for seamless communication between the backend and frontend, providing a user-friendly experience. The Cassandra Database is employed to efficiently store login details, track product availability, and preserve negotiated prices and entire conversation histories. The backend of the chatbot is powered by Python Flask, ensuring robust and scalable performance. To facilitate accessibility across devices, NGROK is employed to run the chatbot as an HTTPS server. This setup allows users to engage in price negotiations and product inquiries effortlessly, while also enabling the system to store and retrieve pertinent information for a streamlined user experience. The amalgamation of th..."
+    },
+    {
+      "path": "price negotiation\\DOCUMENTATION\\LLD.docx",
+      "size_bytes": 113168,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "**Document Type**: DOCX (663 words)\n**Detected Type**: Report/Analysis\n**Content Preview**: Machine Learning NLP Price Negotiation Chatbot Low Level Design Documentation (LLD) Project for: - iNeuron (Machine Learning NLP Price Negotiation Chatbot) By:- - Sarampenta Praveen Context Abstract Introduction Importance of High Level Document (LLD)? Scope Architecture Architecture Design User Interface (UI) flow Tools / Software used Data Handling Error Handling Conclusion Abstract: This project focuses on the development of a Machine Learning Natural Language Processing (NLP) Price Negotiation Chatbot, employing various technologies to enhance its functionality. The chatbot utilizes Dialogflow as an interface for seamless communication between the backend and frontend, providing a user-friendly experience. The Cassandra Database is employed to efficiently store login details, track product availability, and preserve negotiated prices and entire conversation histories. The backend of the chatbot is powered by Python Flask, ensuring robust and scalable performance. To facilitate accessibility across devices, NGROK is employed to run the chatbot as an HTTPS server. This setup allows users to engage in price negotiations and product inquiries effortlessly, while also enabling the system to store and retrieve pertinent information for a streamlined user experience. The amalgamation of these technologies forms a comprehensive solution for an intelligent, efficient, and adaptable price negotiation Chatbot. Introduction: This project introduces a Machine Learning Natural Language..."
+    },
+    {
+      "path": "price negotiation\\DOCUMENTATION\\Presentation.pptx",
+      "size_bytes": 1530976,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\DOCUMENTATION\\wireframe.docx",
+      "size_bytes": 851565,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "**Document Type**: DOCX (201 words)\n**Content Preview**: Wireframe Machine Learning NLP Price Negotiation Chatbot - Sarampenta Praveen Content Abstract Output 2.1. Login Page 2.2. Home Page 2.3. Start Conversation 2.4. New Order 2.5. Adding items to cart 2.6. Billing 2.7. Price Negotiation 2.8. Finalizing Amount Abstract: This project focuses on the development of a Machine Learning Natural Language Processing (NLP) Price Negotiation Chatbot, employing various technologies to enhance its functionality. The chatbot utilizes Dialogflow as an interface for seamless communication between the backend and frontend, providing a user-friendly experience. The Cassandra Database is employed to efficiently store login details, track product availability, and preserve negotiated prices and entire conversation histories. The backend of the chatbot is powered by Python Flask, ensuring robust and scalable performance. To facilitate accessibility across devices, NGROK is employed to run the chatbot as an HTTPS server. This setup allows users to engage in price negotiations and product inquiries effortlessly, while also enabling the system to store and retrieve pertinent information for a streamlined user experience. The amalgamation of these technologies forms a comprehensive solution for an intelligent, efficient, and adaptable price negotiation Chatbot. Output Login page Home page Start conversation New order Adding items to Cart Billing Price Negotiating Finalizing amount Thank You"
+    },
+    {
+      "path": "price negotiation\\DOCUMENTATION\\~$cument.docx",
+      "size_bytes": 162,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "Document file (.docx)"
+    },
+    {
+      "path": "price negotiation\\DOCUMENTATION\\~$DUSTRIAL TRAINING REPORT.docx",
+      "size_bytes": 162,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "Document file (.docx)"
+    },
+    {
+      "path": "price negotiation\\iter.txt",
+      "size_bytes": 1,
+      "lines": 1,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "**Text file** (1 words):\n1"
+    },
+    {
+      "path": "price negotiation\\Limupa Database-token.json",
+      "size_bytes": 300,
+      "lines": 5,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "**JSON data** (3 keys): clientId, secret, token"
+    },
+    {
+      "path": "price negotiation\\limupa-digital-products-store-ecommerce.zip",
+      "size_bytes": 2907967,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\login.py",
+      "size_bytes": 1787,
+      "lines": 59,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "**Global Variables**: a, b, c",
+      "class_details": [],
+      "function_details": []
+    },
+    {
+      "path": "price negotiation\\ngrok.exe",
+      "size_bytes": 25211624,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\requirements.txt",
+      "size_bytes": 62,
+      "lines": 5,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "**Python Dependencies (4 packages)**: Flask, json, Cassandra-driver, hashlib"
+    },
+    {
+      "path": "price negotiation\\secure-connect-limupa-database.zip",
+      "size_bytes": 12289,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\static\\bot.css",
+      "size_bytes": 5094,
+      "lines": 252,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "/* Import Google font - Poppins */\n@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');\n\n* {\n  margin: 0;\n  padding: 0;\n  box-sizing: border-box;\n  font-family: \"Poppins\", sans-serif;\n}\n\n.popup {\n  display: none;\n  position: fixed;\n  bottom: 30px;\n  right: 20px;\n  background: #3498db;\n  color: #fff;\n  padding: 10px 20px;\n  border-radius: 5px;\n}\n\n.chatbot-toggler {\n  position: fixed;\n  bottom: 30px;\n  right: 20px;\n  z-index: 1; /* Ensure the chatbot icon is above the popup */\n}\n.chatbot-toggler {\n  position: fixed;\n  bottom: 30px;\n  right: 35px;\n  outline: none;\n  border: none;\n  height: 50px;\n  width: 50px;\n  display: flex;\n  cursor: pointer;\n  align-items: center;\n  justify-content: center;\n  border-radius: 50%;\n  background: #724ae8;\n  transition..."
+    },
+    {
+      "path": "price negotiation\\static\\bot.js",
+      "size_bytes": 372,
+      "lines": 9,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "const chatbotToggler = document.querySelector(\".chatbot-toggler\");\nconst iframeContainer = document.querySelector(\".iframe-container\");\n\nchatbotToggler.addEventListener(\"click\", () => {\n    // Toggle the display of the iframe\n    const iframe = document.querySelector(\"iframe\");\n    iframe.style.display = (iframe.style.display === \"none\") ? \"block\" : \"none\";\n});\n"
+    },
+    {
+      "path": "price negotiation\\static\\css\\animate.css",
+      "size_bytes": 75599,
+      "lines": 3341,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "@charset \"UTF-8\";\n\n/*!\n * animate.css -http://daneden.me/animate\n * Version - 3.5.1\n * Licensed under the MIT license - http://opensource.org/licenses/MIT\n *\n * Copyright (c) 2016 Daniel Eden\n */\n\n.animated {\n  -webkit-animation-duration: 1s;\n  animation-duration: 1s;\n  -webkit-animation-fill-mode: both;\n  animation-fill-mode: both;\n}\n\n.animated.infinite {\n  -webkit-animation-iteration-count: infinite;\n  animation-iteration-count: infinite;\n}\n\n.animated.hinge {\n  -webkit-animation-duration: 2s;\n  animation-duration: 2s;\n}\n\n.animated.flipOutX,\n.animated.flipOutY,\n.animated.bounceIn,\n.animated.bounceOut {\n  -webkit-animation-duration: .75s;\n  animation-duration: .75s;\n}\n\n@-webkit-keyframes bounce {\n  from, 20%, 53%, 80%, to {\n    -webkit-animation-timing-function: cubic-bezier(0.215, 0.610, ..."
+    },
+    {
+      "path": "price negotiation\\static\\css\\bootstrap.min.css",
+      "size_bytes": 144877,
+      "lines": 7,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "/*!\n * Bootstrap v4.0.0 (https://getbootstrap.com)\n * Copyright 2011-2018 The Bootstrap Authors\n * Copyright 2011-2018 Twitter, Inc.\n * Licensed under MIT (https://github.com/twbs/bootstrap/blob/master/LICENSE)\n */:root{--blue:#007bff;--indigo:#6610f2;--purple:#6f42c1;--pink:#e83e8c;--red:#dc3545;--orange:#fd7e14;--yellow:#ffc107;--green:#28a745;--teal:#20c997;--cyan:#17a2b8;--white:#fff;--gray:#6c757d;--gray-dark:#343a40;--primary:#007bff;--secondary:#6c757d;--success:#28a745;--info:#17a2b8;--warning:#ffc107;--danger:#dc3545;--light:#f8f9fa;--dark:#343a40;--breakpoint-xs:0;--breakpoint-sm:576px;--breakpoint-md:768px;--breakpoint-lg:992px;--breakpoint-xl:1200px;--font-family-sans-serif:-apple-system,BlinkMacSystemFont,\"Segoe UI\",Roboto,\"Helvetica Neue\",Arial,sans-serif,\"Apple Color Emoji\",..."
+    },
+    {
+      "path": "price negotiation\\static\\css\\font-awesome.min.css",
+      "size_bytes": 31024,
+      "lines": 5,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "/*!\n *  Font Awesome 4.7.0 by @davegandy - http://fontawesome.io - @fontawesome\n *  License - http://fontawesome.io/license (Font: SIL OFL 1.1, CSS: MIT License)\n */@font-face{font-family:'FontAwesome';src:url('../fonts/fontawesome-webfont3e6e.eot?v=4.7.0');src:url('../fonts/fontawesome-webfontd41d.eot?#iefix&v=4.7.0') format('embedded-opentype'),url('../fonts/fontawesome-webfont3e6e.woff2?v=4.7.0') format('woff2'),url('../fonts/fontawesome-webfont3e6e.woff?v=4.7.0') format('woff'),url('../fonts/fontawesome-webfont3e6e.ttf?v=4.7.0') format('truetype'),url('../fonts/fontawesome-webfont3e6e.svg?v=4.7.0#fontawesomeregular') format('svg');font-weight:normal;font-style:normal}.fa{display:inline-block;font:normal normal normal 14px/1 FontAwesome;font-size:inherit;text-rendering:auto;-webkit-font..."
+    },
+    {
+      "path": "price negotiation\\static\\css\\fontawesome-stars.css",
+      "size_bytes": 979,
+      "lines": 40,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": ".br-theme-fontawesome-stars .br-widget {\n  height: 28px;\n  white-space: nowrap;\n}\n.br-theme-fontawesome-stars .br-widget a {\n  font: normal normal normal 20px/1 FontAwesome;\n  text-rendering: auto;\n  -webkit-font-smoothing: antialiased;\n  text-decoration: none;\n  margin-right: 2px;\n  font-size: 1.5rem;\n}\n.br-theme-fontawesome-stars .br-widget a:after {\n  content: '\\f005';\n  color: #d2d2d2;\n}\n.br-theme-fontawesome-stars .br-widget a.br-active:after {\n  color: #ff5501;\n}\n.br-theme-fontawesome-stars .br-widget a.br-selected:after {\n  color: #ff5501;\n}\n.br-theme-fontawesome-stars .br-widget .br-current-rating {\n  display: none;\n}\n.br-theme-fontawesome-stars .br-readonly a {\n  cursor: default;\n}\n@media print {\n  .br-theme-fontawesome-stars .br-widget a:after {\n    content: '\\f006';\n    color: b..."
+    },
+    {
+      "path": "price negotiation\\static\\css\\helper.css",
+      "size_bytes": 238911,
+      "lines": 8413,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "/*--\n    - Custom Row\n------------------------------------------*/\n.row-0 {\n  margin-left: 0px;\n  margin-right: 0px; }\n  .row-0 > [class*=\"col\"] {\n    padding-left: 0px;\n    padding-right: 0px; }\n\n.row-1 {\n  margin-left: -1px;\n  margin-right: -1px; }\n  .row-1 > [class*=\"col\"] {\n    padding-left: 1px;\n    padding-right: 1px; }\n\n.row-2 {\n  margin-left: -2px;\n  margin-right: -2px; }\n  .row-2 > [class*=\"col\"] {\n    padding-left: 2px;\n    padding-right: 2px; }\n\n.row-3 {\n  margin-left: -3px;\n  margin-right: -3px; }\n  .row-3 > [class*=\"col\"] {\n    padding-left: 3px;\n    padding-right: 3px; }\n\n.row-4 {\n  margin-left: -4px;\n  margin-right: -4px; }\n  .row-4 > [class*=\"col\"] {\n    padding-left: 4px;\n    padding-right: 4px; }\n\n.row-5 {\n  margin-left: -5px;\n  margin-right: -5px; }\n  .row-5 > [class*=\"c..."
+    },
+    {
+      "path": "price negotiation\\static\\css\\images\\ui-bg_glass_75_d0e5f5_1x400.png",
+      "size_bytes": 243,
+      "lines": 2,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>A0DF1CB8A8DA3F9B</RequestId><HostId>LCQDmqiZ9H73LtpyJJzkiN8FqlDNnwVcwHFzv7dU/31ALHpypSs77NrFB3puKY6OutyMG3IqVPk=</HostId></Error>"
+    },
+    {
+      "path": "price negotiation\\static\\css\\images\\ui-bg_glass_85_dfeffc_1x400.png",
+      "size_bytes": 243,
+      "lines": 2,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>11BD7EEC86D70F82</RequestId><HostId>dBQnn23gwPCbOik+r5l7cuny6HvfekPTCe1jObLf0DrVy2pbCPZhW/sBgoGioUuyPawn9ZAShqE=</HostId></Error>"
+    },
+    {
+      "path": "price negotiation\\static\\css\\images\\ui-bg_glass_95_fef1ec_1x400.png",
+      "size_bytes": 243,
+      "lines": 2,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>D7BA8D6C98BFA9CC</RequestId><HostId>FIjMxFYOd8R07c8JVMYVcnh75ae/sIW6WrGWKfWSLbvxSO8h0DJoPPX3OHkB9lID7jbHPxPJApE=</HostId></Error>"
+    },
+    {
+      "path": "price negotiation\\static\\css\\images\\ui-bg_gloss-wave_55_5c9ccc_500x100.png",
+      "size_bytes": 243,
+      "lines": 2,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>97B0757EAE3B2D36</RequestId><HostId>csDhpfTwBixYTebiqsbm4HpZWmRVm9PGBNE6tbO9tX0w0TX/rxd5GEiYyV05KYTyYulFC13aRX4=</HostId></Error>"
+    },
+    {
+      "path": "price negotiation\\static\\css\\images\\ui-bg_inset-hard_100_f5f8f9_1x100.png",
+      "size_bytes": 243,
+      "lines": 2,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>833756C7B392750A</RequestId><HostId>01FnFIKLJNJ0DTBTmT0YieuXSXXjRH5ZWGUftoIfb8J3DdJlvqXc6/17z/mRnT4z/GYfjMU58GI=</HostId></Error>"
+    },
+    {
+      "path": "price negotiation\\static\\css\\images\\ui-bg_inset-hard_100_fcfdfd_1x100.png",
+      "size_bytes": 243,
+      "lines": 2,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>5AFC74288A61487F</RequestId><HostId>mnPr7CbOWjJUmD8CyIlT0AkciMdiiBmA7gn3fn6qk7DLJWZIFTcOSFGF1RdYg1ZGgR8Vsj50UcQ=</HostId></Error>"
+    },
+    {
+      "path": "price negotiation\\static\\css\\images\\ui-icons_217bc0_256x240.png",
+      "size_bytes": 243,
+      "lines": 2,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>93A030ABC24D8E75</RequestId><HostId>iKRZbyexDAZM6vWJZF7u2qXORj73Sp0f5uafcrwSFrqX0okpASxzARjKSNYOooNMgFLuWUK6wXk=</HostId></Error>"
+    },
+    {
+      "path": "price negotiation\\static\\css\\images\\ui-icons_2e83ff_256x240.png",
+      "size_bytes": 243,
+      "lines": 2,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>414B77A6064609CA</RequestId><HostId>nr3rjYV9U9cV3m4MCljxVxchlu4/ZeQsZngA4QJFWIrP3W5QVEL6oxWfpTNFpwfqcyXpkqDOYAE=</HostId></Error>"
+    },
+    {
+      "path": "price negotiation\\static\\css\\images\\ui-icons_469bdd_256x240.png",
+      "size_bytes": 243,
+      "lines": 2,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>5DEA5B99F563E355</RequestId><HostId>SjvEw0VBj2cwbjWPYJl9e5aenebUmm785Fe6q9kUpLoytVqAm20208g8xWYkXdD/zhfSURc1M6U=</HostId></Error>"
+    },
+    {
+      "path": "price negotiation\\static\\css\\images\\ui-icons_6da8d5_256x240.png",
+      "size_bytes": 243,
+      "lines": 2,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>F3A74237B3E70F3D</RequestId><HostId>eO8aAQ9ycVWflS32joTiBXdUqCSGtovGTx+aqfifeIWS8xrP0Mu9guxjXbCneMyJip4sggozX58=</HostId></Error>"
+    },
+    {
+      "path": "price negotiation\\static\\css\\images\\ui-icons_cd0a0a_256x240.png",
+      "size_bytes": 243,
+      "lines": 2,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>59B850A88B347A57</RequestId><HostId>P7gMSDH5yv2NMrSpUhWK8ipx40aDjyUgG8jBYiO8Bm2kfU84M1a9idrdNoRkExVaxinh/GRWA3w=</HostId></Error>"
+    },
+    {
+      "path": "price negotiation\\static\\css\\images\\ui-icons_d8e7f3_256x240.png",
+      "size_bytes": 243,
+      "lines": 2,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>AB6FA73541999A62</RequestId><HostId>DuA+pdWDap9DsMHXh/Sd+Bt1PHL9It5owtijMaFikVYVXXdQ4DZu5KEG0EFWC0+TMhsSkzjPSME=</HostId></Error>"
+    },
+    {
+      "path": "price negotiation\\static\\css\\images\\ui-icons_f9bd01_256x240.png",
+      "size_bytes": 243,
+      "lines": 2,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>9552595B1BEF0576</RequestId><HostId>DJQuEiMcpnia2uc3qB0RAGQMxbqxFU6TNt4kh+mwulZeSOH+Rvdq2SIrz8cKL0OHS1RQYYlkZL4=</HostId></Error>"
+    },
+    {
+      "path": "price negotiation\\static\\css\\jquery-ui.min.css",
+      "size_bytes": 17598,
+      "lines": 7,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "/*! jQuery UI - v1.12.1 - 2017-07-09\n* http://jqueryui.com\n* Includes: core.css, slider.css, theme.css\n* To view and modify this theme, visit http://jqueryui.com/themeroller/?scope=&folderName=redmond&cornerRadiusShadow=8px&offsetLeftShadow=-8px&offsetTopShadow=-8px&thicknessShadow=8px&opacityShadow=30&bgImgOpacityShadow=0&bgTextureShadow=flat&bgColorShadow=aaaaaa&opacityOverlay=30&bgImgOpacityOverlay=0&bgTextureOverlay=flat&bgColorOverlay=aaaaaa&iconColorError=cd0a0a&fcError=cd0a0a&borderColorError=cd0a0a&bgImgOpacityError=95&bgTextureError=glass&bgColorError=fef1ec&iconColorHighlight=2e83ff&fcHighlight=363636&borderColorHighlight=fad42e&bgImgOpacityHighlight=55&bgTextureHighlight=flat&bgColorHighlight=fbec88&iconColorActive=f9bd01&fcActive=e17009&borderColorActive=79b7e7&bgImgOpacityActi..."
+    },
+    {
+      "path": "price negotiation\\static\\css\\magnific-popup.css",
+      "size_bytes": 7686,
+      "lines": 364,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "/* Magnific Popup CSS */\n.mfp-bg {\n  top: 0;\n  left: 0;\n  width: 100%;\n  height: 100%;\n  z-index: 1042;\n  overflow: hidden;\n  position: fixed;\n  background: #0b0b0b;\n  opacity: 0.8;\n  filter: alpha(opacity=80); }\n\n.mfp-wrap {\n  top: 0;\n  left: 0;\n  width: 100%;\n  height: 100%;\n  z-index: 1043;\n  position: fixed;\n  outline: none !important;\n  -webkit-backface-visibility: hidden; }\n\n.mfp-container {\n  text-align: center;\n  position: absolute;\n  width: 100%;\n  height: 100%;\n  left: 0;\n  top: 0;\n  padding: 0 8px;\n  -webkit-box-sizing: border-box;\n  -moz-box-sizing: border-box;\n  box-sizing: border-box; }\n\n.mfp-container:before {\n  content: '';\n  display: inline-block;\n  height: 100%;\n  vertical-align: middle; }\n\n.mfp-align-top .mfp-container:before {\n  display: none; }\n\n.mfp-content {\n  positi..."
+    },
+    {
+      "path": "price negotiation\\static\\css\\material-design-iconic-font.min.css",
+      "size_bytes": 70827,
+      "lines": 1,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "@font-face{font-family:Material-Design-Iconic-Font;src:url(../fonts/Material-Design-Iconic-Fontd1f1.woff2?v=2.2.0) format('woff2'),url(../fonts/Material-Design-Iconic-Fontd1f1.woff?v=2.2.0) format('woff'),url(../fonts/Material-Design-Iconic-Fontd1f1.ttf?v=2.2.0) format('truetype')}.zmdi{display:inline-block;font:normal normal normal 14px/1 'Material-Design-Iconic-Font';font-size:inherit;text-rendering:auto;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.zmdi-hc-lg{font-size:1.33333333em;line-height:.75em;vertical-align:-15%}.zmdi-hc-2x{font-size:2em}.zmdi-hc-3x{font-size:3em}.zmdi-hc-4x{font-size:4em}.zmdi-hc-5x{font-size:5em}.zmdi-hc-fw{width:1.28571429em;text-align:center}.zmdi-hc-ul{padding-left:0;margin-left:2.14285714em;list-style-type:none}.zmdi-hc-ul>li{positio..."
+    },
+    {
+      "path": "price negotiation\\static\\css\\meanmenu.css",
+      "size_bytes": 2621,
+      "lines": 9,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "/*! #######################################################################\n\n\tMeanMenu 2.0.7\n\t--------\n\n\tTo be used with jquery.meanmenu.js by Chris Wharton (http://www.meanthemes.com/plugins/meanmenu/)\n\n####################################################################### */a.meanmenu-reveal{display:none}.mean-container .mean-bar{float:left;width:100%;position:relative;background:#0c1923;padding:4px 0;min-height:42px;z-index:999999}.mean-container a.meanmenu-reveal{width:22px;height:22px;padding:13px 13px 11px;position:absolute;top:0;right:0;cursor:pointer;color:#fff;text-decoration:none;font-size:16px;text-indent:-9999em;line-height:22px;font-size:1px;display:block;font-family:Arial,Helvetica,sans-serif;font-weight:700}.mean-container a.meanmenu-reveal span{display:block;background:#ff..."
+    },
+    {
+      "path": "price negotiation\\static\\css\\nice-select.css",
+      "size_bytes": 4007,
+      "lines": 139,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": ".nice-select {\n  -webkit-tap-highlight-color: transparent;\n  background-color: #fff;\n  border-radius: 5px;\n  border: solid 1px #e8e8e8;\n  box-sizing: border-box;\n  clear: both;\n  cursor: pointer;\n  display: block;\n  float: left;\n  font-family: inherit;\n  font-size: 14px;\n  font-weight: normal;\n  height: 42px;\n  line-height: 40px;\n  outline: none;\n  padding-left: 18px;\n  padding-right: 30px;\n  position: relative;\n  text-align: left !important;\n  -webkit-transition: all 0.2s ease-in-out;\n  transition: all 0.2s ease-in-out;\n  -webkit-user-select: none;\n     -moz-user-select: none;\n      -ms-user-select: none;\n          user-select: none;\n  white-space: nowrap;\n  width: auto; }\n  .nice-select:hover {\n    border-color: #dbdbdb; }\n  .nice-select:active, .nice-select.open, .nice-select:focus {\n  ..."
+    },
+    {
+      "path": "price negotiation\\static\\css\\owl.carousel.min.css",
+      "size_bytes": 2936,
+      "lines": 6,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "/**\n * Owl Carousel v2.2.1\n * Copyright 2013-2017 David Deutsch\n * Licensed under  ()\n */\n.owl-carousel,.owl-carousel .owl-item{-webkit-tap-highlight-color:transparent;position:relative}.owl-carousel{display:none;width:100%;z-index:1}.owl-carousel .owl-stage{position:relative;-ms-touch-action:pan-Y;-moz-backface-visibility:hidden}.owl-carousel .owl-stage:after{content:\".\";display:block;clear:both;visibility:hidden;line-height:0;height:0}.owl-carousel .owl-stage-outer{position:relative;overflow:hidden;-webkit-transform:translate3d(0,0,0)}.owl-carousel .owl-item,.owl-carousel .owl-wrapper{-webkit-backface-visibility:hidden;-moz-backface-visibility:hidden;-ms-backface-visibility:hidden;-webkit-transform:translate3d(0,0,0);-moz-transform:translate3d(0,0,0);-ms-transform:translate3d(0,0,0)}.owl..."
+    },
+    {
+      "path": "price negotiation\\static\\css\\owl.video.play.png",
+      "size_bytes": 243,
+      "lines": 2,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>B7269F648A1330A8</RequestId><HostId>efFQYgntDjkcxdyRvLpw5HRiFYqXJ1sPAX+65G+HmeNN69j2lTKa+GGU/DW58QiDEy4gKsKvglA=</HostId></Error>"
+    },
+    {
+      "path": "price negotiation\\static\\css\\responsive.css",
+      "size_bytes": 19863,
+      "lines": 916,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "/*------------------------------------------------------------------------------------\nTemplate:   limupa - Digital Products Store ECommerce Bootstrap 4 Template\nAuthor: HasTech\nVersion: 1\nNote: responsive.css, All Responsive CSS Style For This Theme Included In This File.\n---------------------------------------------------------------*/\n/* Large Desktop Device :1501px*/\n@media (min-width: 1501px) {\n\t/*Li's Default Container*/\n\t.container {\n\t    max-width: 1170px;\n\t    padding-left: 0;\n\t    padding-right: 0;\n\t}\n}\n/*Desktop Device : 1200px*/\n@media (min-width: 1200px) and (max-width: 1500px) {\n\t/*Li's Default Container*/\n\t.container {\n\t    max-width: 1170px;\n\t    padding-left: 0;\n\t    padding-right: 0;\n\t}\n}\n/* Normal Device :992px. */\n@media (min-width: 992px) and (max-width: 1199px) {\n\t/*H..."
+    },
+    {
+      "path": "price negotiation\\static\\css\\slick.css",
+      "size_bytes": 1729,
+      "lines": 118,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "/* Slider */\n.slick-slider\n{\n    position: relative;\n\n    display: block;\n    box-sizing: border-box;\n\n    -webkit-user-select: none;\n       -moz-user-select: none;\n        -ms-user-select: none;\n            user-select: none;\n\n    -webkit-touch-callout: none;\n    -khtml-user-select: none;\n    -ms-touch-action: pan-y;\n        touch-action: pan-y;\n    -webkit-tap-highlight-color: transparent;\n}\n\n.slick-list\n{\n    position: relative;\n\n    display: block;\n    overflow: hidden;\n\n    margin: 0;\n    padding: 0;\n}\n.slick-list:focus\n{\n    outline: none;\n}\n.slick-list.dragging\n{\n    cursor: pointer;\n    cursor: hand;\n}\n\n.slick-slider .slick-track,\n.slick-slider .slick-list\n{\n    -webkit-transform: translate3d(0, 0, 0);\n       -moz-transform: translate3d(0, 0, 0);\n        -ms-transform: translate3d(..."
+    },
+    {
+      "path": "price negotiation\\static\\css\\venobox.css",
+      "size_bytes": 11453,
+      "lines": 228,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "/* ------ venobox.css --------*/\n.vbox-overlay *, .vbox-overlay *:before, .vbox-overlay *:after{\n    -webkit-backface-visibility: hidden;\n    -webkit-box-sizing:border-box;\n    -moz-box-sizing:border-box;\n    box-sizing:border-box;\n\n}\n.vbox-overlay{\n    display: -webkit-flex;\n    display: flex;\n    -webkit-flex-direction: column;\n    flex-direction: column;\n    -webkit-justify-content: center;\n    justify-content: center;\n    -webkit-align-items: center;\n    align-items: center;\n    position: fixed;\n    left: 0;\n    top: 0;\n    bottom: 0;\n    right: 0;\n    z-index: 9999;\n    -webkit-transform:translateZ(1000px);\n    transform: translateZ(1000px);\n    transform-style: preserve-3d;\n}\n\n/* ----- navigation ----- */\n.vbox-title{\n    width: 100%;\n    height: 40px;\n    float: left;\n    text-align..."
+    },
+    {
+      "path": "price negotiation\\static\\fonts\\fontawesome-webfont3e6e.eot",
+      "size_bytes": 165742,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\static\\fonts\\fontawesome-webfont3e6e.svg",
+      "size_bytes": 444379,
+      "lines": 2672,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "<?xml version=\"1.0\" standalone=\"no\"?>\n<!DOCTYPE svg PUBLIC \"-//W3C//DTD SVG 1.1//EN\" \"http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd\" >\n<svg>\n<metadata>\nCreated by FontForge 20120731 at Mon Oct 24 17:37:40 2016\n By ,,,\nCopyright Dave Gandy 2016. All rights reserved.\n</metadata>\n<defs>\n<font id=\"FontAwesome\" horiz-adv-x=\"1536\" >\n  <font-face \n    font-family=\"FontAwesome\"\n    font-weight=\"400\"\n    font-stretch=\"normal\"\n    units-per-em=\"1792\"\n    panose-1=\"0 0 0 0 0 0 0 0 0 0\"\n    ascent=\"1536\"\n    descent=\"-256\"\n    bbox=\"-1.02083 -256.962 2304.6 1537.02\"\n    underline-thickness=\"0\"\n    underline-position=\"0\"\n    unicode-range=\"U+0020-F500\"\n  />\n<missing-glyph horiz-adv-x=\"896\" \nd=\"M224 112h448v1312h-448v-1312zM112 0v1536h672v-1536h-672z\" />\n    <glyph glyph-name=\".notdef\" horiz-adv-x=\"8..."
+    },
+    {
+      "path": "price negotiation\\static\\fonts\\fontawesome-webfont3e6e.ttf",
+      "size_bytes": 165548,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\static\\fonts\\fontawesome-webfont3e6e.woff",
+      "size_bytes": 98024,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\static\\fonts\\fontawesome-webfont3e6e.woff2",
+      "size_bytes": 77160,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\static\\fonts\\fontawesome-webfontd41d.eot",
+      "size_bytes": 165742,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\static\\fonts\\Material-Design-Iconic-Fontd1f1.ttf",
+      "size_bytes": 99212,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\static\\fonts\\Material-Design-Iconic-Fontd1f1.woff",
+      "size_bytes": 50312,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\static\\fonts\\Material-Design-Iconic-Fontd1f1.woff2",
+      "size_bytes": 38384,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\static\\images\\about-us\\icon\\1.png",
+      "size_bytes": 1837,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\static\\images\\about-us\\icon\\2.png",
+      "size_bytes": 1477,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\static\\images\\about-us\\icon\\3.png",
+      "size_bytes": 1806,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\static\\images\\about-us\\icon\\4.png",
+      "size_bytes": 1538,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\static\\images\\banner\\1_1.jpg",
+      "size_bytes": 24964,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\static\\images\\banner\\1_2.jpg",
+      "size_bytes": 22090,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\static\\images\\banner\\1_3.jpg",
+      "size_bytes": 16618,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\static\\images\\banner\\1_4.jpg",
+      "size_bytes": 17830,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\static\\images\\banner\\1_5.jpg",
+      "size_bytes": 23466,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\static\\images\\banner\\2_1.jpg",
+      "size_bytes": 27184,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\static\\images\\banner\\2_2.jpg",
+      "size_bytes": 21867,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\static\\images\\banner\\2_3.jpg",
+      "size_bytes": 29694,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\static\\images\\banner\\2_4.jpg",
+      "size_bytes": 29482,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\static\\images\\banner\\2_5.jpg",
+      "size_bytes": 27282,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\static\\images\\banner\\2_6.jpg",
+      "size_bytes": 26648,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\static\\images\\banner\\3_1.jpg",
+      "size_bytes": 17491,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\static\\images\\banner\\3_2.jpg",
+      "size_bytes": 15134,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\static\\images\\banner\\featured-banner.jpg",
+      "size_bytes": 26376,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\static\\images\\bg-banner\\1.jpg",
+      "size_bytes": 50462,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\static\\images\\bg-banner\\2.jpg",
+      "size_bytes": 33094,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\static\\images\\blog-banner\\1.jpg",
+      "size_bytes": 29224,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\static\\images\\blog-banner\\2.jpg",
+      "size_bytes": 25410,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\static\\images\\blog-banner\\3.jpg",
+      "size_bytes": 24361,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\static\\images\\blog-banner\\5.jpg",
+      "size_bytes": 17583,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\static\\images\\blog-banner\\6.jpg",
+      "size_bytes": 46065,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\static\\images\\blog-banner\\bg-banner.jpg",
+      "size_bytes": 50462,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\static\\images\\blog-banner\\large-size\\1.jpg",
+      "size_bytes": 35079,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\static\\images\\blog-banner\\large-size\\2.jpg",
+      "size_bytes": 28233,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\static\\images\\blog-banner\\large-size\\3.jpg",
+      "size_bytes": 31584,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\static\\images\\favicon.png",
+      "size_bytes": 521,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\static\\images\\featured-product\\1.jpg",
+      "size_bytes": 9289,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\static\\images\\featured-product\\2.jpg",
+      "size_bytes": 8322,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\static\\images\\featured-product\\3.jpg",
+      "size_bytes": 7000,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\static\\images\\featured-product\\4.jpg",
+      "size_bytes": 13184,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\static\\images\\featured-product\\5.jpg",
+      "size_bytes": 9469,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\static\\images\\featured-product\\6.jpg",
+      "size_bytes": 19446,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\static\\images\\menu\\flag-icon\\1.jpg",
+      "size_bytes": 455,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\static\\images\\menu\\flag-icon\\2.jpg",
+      "size_bytes": 11574,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\static\\images\\menu\\li-bg-menu.jpg",
+      "size_bytes": 13572,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\static\\images\\menu\\logo\\1.jpg",
+      "size_bytes": 2264,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\static\\images\\menu\\logo\\2.jpg",
+      "size_bytes": 2114,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\static\\images\\payment\\1.png",
+      "size_bytes": 4355,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\static\\images\\product\\large-size\\1.jpg",
+      "size_bytes": 17141,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\static\\images\\product\\large-size\\10.jpg",
+      "size_bytes": 6731,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\static\\images\\product\\large-size\\11.jpg",
+      "size_bytes": 7000,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\static\\images\\product\\large-size\\12.jpg",
+      "size_bytes": 8322,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\static\\images\\product\\large-size\\13.jpg",
+      "size_bytes": 254808,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\static\\images\\product\\large-size\\2.jpg",
+      "size_bytes": 6925,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\static\\images\\product\\large-size\\3.jpg",
+      "size_bytes": 9469,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\static\\images\\product\\large-size\\4.jpg",
+      "size_bytes": 12387,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\static\\images\\product\\large-size\\5.jpg",
+      "size_bytes": 9289,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\static\\images\\product\\large-size\\6.jpg",
+      "size_bytes": 7529,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\static\\images\\product\\large-size\\7.jpg",
+      "size_bytes": 19446,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\static\\images\\product\\large-size\\8.jpg",
+      "size_bytes": 13184,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\static\\images\\product\\large-size\\9.jpg",
+      "size_bytes": 7622,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\static\\images\\product\\small-size\\1.jpg",
+      "size_bytes": 8743,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\static\\images\\product\\small-size\\2.jpg",
+      "size_bytes": 3973,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\static\\images\\product\\small-size\\3.jpg",
+      "size_bytes": 5447,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\static\\images\\product\\small-size\\4.jpg",
+      "size_bytes": 6553,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\static\\images\\product\\small-size\\5.jpg",
+      "size_bytes": 3933,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\static\\images\\product\\small-size\\6.jpg",
+      "size_bytes": 4426,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\static\\images\\product-details\\1.jpg",
+      "size_bytes": 5778,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\static\\images\\product-details\\admin.png",
+      "size_bytes": 3611,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\static\\images\\product-details\\user.png",
+      "size_bytes": 4812,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\static\\images\\shipping-icon\\1.png",
+      "size_bytes": 1013,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\static\\images\\shipping-icon\\2.png",
+      "size_bytes": 847,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\static\\images\\shipping-icon\\3.png",
+      "size_bytes": 1269,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\static\\images\\shipping-icon\\4.png",
+      "size_bytes": 1179,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\static\\images\\slider\\1.jpg",
+      "size_bytes": 35079,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\static\\images\\slider\\10.jpg",
+      "size_bytes": 243,
+      "lines": 2,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>A3419E2083AA23EF</RequestId><HostId>sY9SqAZ7hZoLZgrhg1qkcAjqeUIlTOySx0RNAgiIE/YHHj6bbxCxghUP8i+envTpB+KTrorS+OI=</HostId></Error>"
+    },
+    {
+      "path": "price negotiation\\static\\images\\slider\\11.jpg",
+      "size_bytes": 243,
+      "lines": 2,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>D9A89EC039EE0016</RequestId><HostId>13mTDOSnOqji05EVDyb6noI9kODNFeodh4NXRGMnXthtftZU2j+U51dXlrbHmqvWrJPBdrYFWos=</HostId></Error>"
+    },
+    {
+      "path": "price negotiation\\static\\images\\slider\\12.jpg",
+      "size_bytes": 243,
+      "lines": 2,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>DAEBB4711320CD0E</RequestId><HostId>URHNTuUOiuGqk7wEF5e05+Z70vFNEfRNb0ryHvvvhXDnLFgVdhjd2QkRIM6ucGU3bUBi4IiPKek=</HostId></Error>"
+    },
+    {
+      "path": "price negotiation\\static\\images\\slider\\2.jpg",
+      "size_bytes": 28233,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\static\\images\\slider\\3.jpg",
+      "size_bytes": 31584,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\static\\images\\slider\\4.jpg",
+      "size_bytes": 31469,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\static\\images\\slider\\5.jpg",
+      "size_bytes": 19821,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\static\\images\\slider\\6.jpg",
+      "size_bytes": 46718,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\static\\images\\slider\\7.jpg",
+      "size_bytes": 35080,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\static\\images\\slider\\8.jpg",
+      "size_bytes": 17981,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\static\\images\\slider\\9.jpg",
+      "size_bytes": 20498,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\static\\images\\static-top\\1.jpg",
+      "size_bytes": 2863,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\static\\images\\team\\1.png",
+      "size_bytes": 17787,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\static\\images\\team\\2.png",
+      "size_bytes": 19011,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\static\\images\\team\\3.png",
+      "size_bytes": 32648,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\static\\images\\team\\4.png",
+      "size_bytes": 13517,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\static\\images\\wishlist-thumb\\1.jpg",
+      "size_bytes": 2217,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\static\\images\\wishlist-thumb\\2.jpg",
+      "size_bytes": 3008,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\static\\images\\wishlist-thumb\\3.jpg",
+      "size_bytes": 1988,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "price negotiation\\static\\js\\ajax-mail.js",
+      "size_bytes": 1249,
+      "lines": 49,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "$(function() {\n\n\t// Get the form.\n\tvar form = $('#contact-form');\n\n\t// Get the messages div.\n\tvar formMessages = $('.form-messege');\n\n\t// Set up an event listener for the contact form.\n\t$(form).submit(function(e) {\n\t\t// Stop the browser from submitting the form.\n\t\te.preventDefault();\n\n\t\t// Serialize the form data.\n\t\tvar formData = $(form).serialize();\n\n\t\t// Submit the form using AJAX.\n\t\t$.ajax({\n\t\t\ttype: 'POST',\n\t\t\turl: $(form).attr('action'),\n\t\t\tdata: formData\n\t\t})\n\t\t.done(function(response) {\n\t\t\t// Make sure that the formMessages div has the 'success' class.\n\t\t\t$(formMessages).removeClass('error');\n\t\t\t$(formMessages).addClass('success');\n\n\t\t\t// Set the message text.\n\t\t\t$(formMessages).text(response);\n\n\t\t\t// Clear the form.\n\t\t\t$('#contact-form input,#contact-form textarea').val('');\n\t\t})\n..."
+    },
+    {
+      "path": "price negotiation\\static\\js\\bootstrap.min.js",
+      "size_bytes": 48944,
+      "lines": 7,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "/*!\n  * Bootstrap v4.0.0 (https://getbootstrap.com)\n  * Copyright 2011-2018 The Bootstrap Authors (https://github.com/twbs/bootstrap/graphs/contributors)\n  * Licensed under MIT (https://github.com/twbs/bootstrap/blob/master/LICENSE)\n  */\n!function(t,e){\"object\"==typeof exports&&\"undefined\"!=typeof module?e(exports,require(\"jquery\"),require(\"popper.js\")):\"function\"==typeof define&&define.amd?define([\"exports\",\"jquery\",\"popper.js\"],e):e(t.bootstrap={},t.jQuery,t.Popper)}(this,function(t,e,n){\"use strict\";function i(t,e){for(var n=0;n<e.length;n++){var i=e[n];i.enumerable=i.enumerable||!1,i.configurable=!0,\"value\"in i&&(i.writable=!0),Object.defineProperty(t,i.key,i)}}function s(t,e,n){return e&&i(t.prototype,e),n&&i(t,n),t}function r(){return(r=Object.assign||function(t){for(var e=1;e<argume..."
+    },
+    {
+      "path": "price negotiation\\static\\js\\imagesloaded.pkgd.min.js",
+      "size_bytes": 5559,
+      "lines": 7,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "/*!\n * imagesLoaded PACKAGED v4.1.3\n * JavaScript is all like \"You images are done yet or what?\"\n * MIT License\n */\n\n!function(e,t){\"function\"==typeof define&&define.amd?define(\"ev-emitter/ev-emitter\",t):\"object\"==typeof module&&module.exports?module.exports=t():e.EvEmitter=t()}(\"undefined\"!=typeof window?window:this,function(){function e(){}var t=e.prototype;return t.on=function(e,t){if(e&&t){var i=this._events=this._events||{},n=i[e]=i[e]||[];return-1==n.indexOf(t)&&n.push(t),this}},t.once=function(e,t){if(e&&t){this.on(e,t);var i=this._onceEvents=this._onceEvents||{},n=i[e]=i[e]||{};return n[t]=!0,this}},t.off=function(e,t){var i=this._events&&this._events[e];if(i&&i.length){var n=i.indexOf(t);return-1!=n&&i.splice(n,1),this}},t.emitEvent=function(e,t){var i=this._events&&this._events[e..."
+    },
+    {
+      "path": "price negotiation\\static\\js\\isotope.pkgd.min.js",
+      "size_bytes": 35313,
+      "lines": 12,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "/*!\n * Isotope PACKAGED v3.0.4\n *\n * Licensed GPLv3 for open source use\n * or Isotope Commercial License for commercial use\n *\n * http://isotope.metafizzy.co\n * Copyright 2017 Metafizzy\n */\n\n!function(t,e){\"function\"==typeof define&&define.amd?define(\"jquery-bridget/jquery-bridget\",[\"jquery\"],function(i){return e(t,i)}):\"object\"==typeof module&&module.exports?module.exports=e(t,require(\"jquery\")):t.jQueryBridget=e(t,t.jQuery)}(window,function(t,e){\"use strict\";function i(i,s,a){function u(t,e,o){var n,s=\"$().\"+i+'(\"'+e+'\")';return t.each(function(t,u){var h=a.data(u,i);if(!h)return void r(i+\" not initialized. Cannot call methods, i.e. \"+s);var d=h[e];if(!d||\"_\"==e.charAt(0))return void r(s+\" is not a valid method\");var l=d.apply(h,o);n=void 0===n?l:n}),void 0!==n?n:t}function h(t,e){t.each..."
+    },
+    {
+      "path": "price negotiation\\static\\js\\jquery-ui.min.js",
+      "size_bytes": 22224,
+      "lines": 6,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "/*! jQuery UI - v1.12.1 - 2017-07-09\n* http://jqueryui.com\n* Includes: widget.js, keycode.js, widgets/mouse.js, widgets/slider.js\n* Copyright jQuery Foundation and other contributors; Licensed MIT */\n\n(function(t){\"function\"==typeof define&&define.amd?define([\"jquery\"],t):t(jQuery)})(function(t){t.ui=t.ui||{},t.ui.version=\"1.12.1\";var e=0,i=Array.prototype.slice;t.cleanData=function(e){return function(i){var s,n,o;for(o=0;null!=(n=i[o]);o++)try{s=t._data(n,\"events\"),s&&s.remove&&t(n).triggerHandler(\"remove\")}catch(a){}e(i)}}(t.cleanData),t.widget=function(e,i,s){var n,o,a,r={},h=e.split(\".\")[0];e=e.split(\".\")[1];var l=h+\"-\"+e;return s||(s=i,i=t.Widget),t.isArray(s)&&(s=t.extend.apply(null,[{}].concat(s))),t.expr[\":\"][l.toLowerCase()]=function(e){return!!t.data(e,l)},t[h]=t[h]||{},n=t[h][e]..."
+    },
+    {
+      "path": "price negotiation\\static\\js\\jquery.barrating.min.js",
+      "size_bytes": 5826,
+      "lines": 2,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "!function(t){\"function\"==typeof define&&define.amd?define([\"jquery\"],t):\"object\"==typeof module&&module.exports?module.exports=t(require(\"jquery\")):t(jQuery)}(function(t){var e=function(){function e(){var e=this,n=function(){var n=[\"br-wrapper\"];\"\"!==e.options.theme&&n.push(\"br-theme-\"+e.options.theme),e.$elem.wrap(t(\"<div />\",{\"class\":n.join(\" \")}))},i=function(){e.$elem.unwrap()},a=function(n){return t.isNumeric(n)&&(n=Math.floor(n)),t('option[value=\"'+n+'\"]',e.$elem)},r=function(){var n=e.options.initialRating;return n?a(n):t(\"option:selected\",e.$elem)},o=function(){var n=e.$elem.find('option[value=\"'+e.options.emptyValue+'\"]');return!n.length&&e.options.allowEmpty?(n=t(\"<option />\",{value:e.options.emptyValue}),n.prependTo(e.$elem)):n},l=function(t){var n=e.$elem.data(\"barrating\");retu..."
+    },
+    {
+      "path": "price negotiation\\static\\js\\jquery.countdown.min.js",
+      "size_bytes": 5339,
+      "lines": 22,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "/*!\n * The Final Countdown for jQuery v2.2.0 (http://hilios.github.io/jQuery.countdown/)\n * Copyright (c) 2016 Edson Hilios\n * \n * Permission is hereby granted, free of charge, to any person obtaining a copy of\n * this software and associated documentation files (the \"Software\"), to deal in\n * the Software without restriction, including without limitation the rights to\n * use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of\n * the Software, and to permit persons to whom the Software is furnished to do so,\n * subject to the following conditions:\n * \n * The above copyright notice and this permission notice shall be included in all\n * copies or substantial portions of the Software.\n * \n * THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\n *..."
+    },
+    {
+      "path": "price negotiation\\static\\js\\jquery.counterup.min.js",
+      "size_bytes": 1067,
+      "lines": 8,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "/*!\n* jquery.counterup.js 1.0\n*\n* Copyright 2013, Benjamin Intal http://gambit.ph @bfintal\n* Released under the GPL v2 License\n*\n* Date: Nov 26, 2013\n*/(function(e){\"use strict\";e.fn.counterUp=function(t){var n=e.extend({time:400,delay:10},t);return this.each(function(){var t=e(this),r=n,i=function(){var e=[],n=r.time/r.delay,i=t.text(),s=/[0-9]+,[0-9]+/.test(i);i=i.replace(/,/g,\"\");var o=/^[0-9]+$/.test(i),u=/^[0-9]+\\.[0-9]+$/.test(i),a=u?(i.split(\".\")[1]||[]).length:0;for(var f=n;f>=1;f--){var l=parseInt(i/n*f);u&&(l=parseFloat(i/n*f).toFixed(a));if(s)while(/(\\d+)(\\d{3})/.test(l.toString()))l=l.toString().replace(/(\\d+)(\\d{3})/,\"$1,$2\");e.unshift(l)}t.data(\"counterup-nums\",e);t.text(\"0\");var c=function(){t.text(t.data(\"counterup-nums\").shift());if(t.data(\"counterup-nums\").length)setTimeo..."
+    },
+    {
+      "path": "price negotiation\\static\\js\\jquery.magnific-popup.min.js",
+      "size_bytes": 20892,
+      "lines": 4,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "/*! Magnific Popup - v0.9.9 - 2013-11-15\n* http://dimsemenov.com/plugins/magnific-popup/\n* Copyright (c) 2013 Dmitry Semenov; */\n(function(e){var t,n,i,o,r,a,s,l=\"Close\",c=\"BeforeClose\",d=\"AfterClose\",u=\"BeforeAppend\",p=\"MarkupParse\",f=\"Open\",m=\"Change\",g=\"mfp\",v=\".\"+g,h=\"mfp-ready\",C=\"mfp-removing\",y=\"mfp-prevent-close\",w=function(){},b=!!window.jQuery,I=e(window),x=function(e,n){t.ev.on(g+e+v,n)},k=function(t,n,i,o){var r=document.createElement(\"div\");return r.className=\"mfp-\"+t,i&&(r.innerHTML=i),o?n&&n.appendChild(r):(r=e(r),n&&r.appendTo(n)),r},T=function(n,i){t.ev.triggerHandler(g+n,i),t.st.callbacks&&(n=n.charAt(0).toLowerCase()+n.slice(1),t.st.callbacks[n]&&t.st.callbacks[n].apply(t,e.isArray(i)?i:[i]))},E=function(n){return n===s&&t.currTemplate.closeBtn||(t.currTemplate.closeBtn=..."
+    },
+    {
+      "path": "price negotiation\\static\\js\\jquery.meanmenu.min.js",
+      "size_bytes": 4019,
+      "lines": 1,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "!function($){\"use strict\";$.fn.meanmenu=function(e){var n={meanMenuTarget:jQuery(this),meanMenuContainer:\"body\",meanMenuClose:\"X\",meanMenuCloseSize:\"18px\",meanMenuOpen:\"<span /><span /><span />\",meanRevealPosition:\"right\",meanRevealPositionDistance:\"0\",meanRevealColour:\"\",meanScreenWidth:\"480\",meanNavPush:\"\",meanShowChildren:!0,meanExpandableChildren:!0,meanExpand:\"+\",meanContract:\"-\",meanRemoveAttrs:!1,onePage:!1,meanDisplay:\"block\",removeElements:\"\"};e=$.extend(n,e);var a=window.innerWidth||document.documentElement.clientWidth;return this.each(function(){var n=e.meanMenuTarget,t=e.meanMenuContainer,r=e.meanMenuClose,i=e.meanMenuCloseSize,s=e.meanMenuOpen,u=e.meanRevealPosition,m=e.meanRevealPositionDistance,l=e.meanRevealColour,o=e.meanScreenWidth,c=e.meanNavPush,v=\".meanmenu-reveal\",h=e..."
+    },
+    {
+      "path": "price negotiation\\static\\js\\jquery.mixitup.min.js",
+      "size_bytes": 28935,
+      "lines": 14,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "/**!\n * MixItUp v2.1.11\n *\n * @copyright Copyright 2015 KunkaLabs Limited.\n * @author    KunkaLabs Limited.\n * @link      https://mixitup.kunkalabs.com\n *\n * @license   Commercial use requires a commercial license.\n *            https://mixitup.kunkalabs.com/licenses/\n *\n *            Non-commercial use permitted under terms of CC-BY-NC license.\n *            http://creativecommons.org/licenses/by-nc/3.0/\n */\n!function(a,b){\"use strict\";a.MixItUp=function(){var b=this;b._execAction(\"_constructor\",0),a.extend(b,{selectors:{target:\".mix\",filter:\".filter\",sort:\".sort\"},animation:{enable:!0,effects:\"fade scale\",duration:600,easing:\"ease\",perspectiveDistance:\"3000\",perspectiveOrigin:\"50% 50%\",queue:!0,queueLimit:1,animateChangeLayout:!1,animateResizeContainer:!0,animateResizeTargets:!1,staggerS..."
+    },
+    {
+      "path": "price negotiation\\static\\js\\jquery.nice-select.min.js",
+      "size_bytes": 2942,
+      "lines": 4,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "/*  jQuery Nice Select - v1.0\n    https://github.com/hernansartorio/jquery-nice-select\n    Made by Hernán Sartorio  */\n!function(e){e.fn.niceSelect=function(t){function s(t){t.after(e(\"<div></div>\").addClass(\"nice-select\").addClass(t.attr(\"class\")||\"\").addClass(t.attr(\"disabled\")?\"disabled\":\"\").attr(\"tabindex\",t.attr(\"disabled\")?null:\"0\").html('<span class=\"current\"></span><ul class=\"list\"></ul>'));var s=t.next(),n=t.find(\"option\"),i=t.find(\"option:selected\");s.find(\".current\").html(i.data(\"display\")||i.text()),n.each(function(t){var n=e(this),i=n.data(\"display\");s.find(\"ul\").append(e(\"<li></li>\").attr(\"data-value\",n.val()).attr(\"data-display\",i||null).addClass(\"option\"+(n.is(\":selected\")?\" selected\":\"\")+(n.is(\":disabled\")?\" disabled\":\"\")).html(n.text()))})}if(\"string\"==typeof t)return\"upd..."
+    },
+    {
+      "path": "price negotiation\\static\\js\\main.js",
+      "size_bytes": 15887,
+      "lines": 536,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "/*--------------------------------------------------\nTemplate Name: limupa;\nDescription: limupa - Digital Products Store ECommerce Bootstrap 4 Template;\nTemplate URI:;\nAuthor Name:HasTech;\nAuthor URI:;\nVersion: 1;\nNote: main.js, All Default Scripting Languages For This Theme Included In This File.\n-----------------------------------------------------\n\t\tCSS INDEX\n\t\t================\n\t\t01. Li's Meanmenu\n\t\t02. Header Dropdown\n\t\t03. Li's Sticky Menu Activation\n\t\t04. Nice Select\n\t\t05. Main Slider Activision\n\t\t06. Li's Product Activision\n\t\t07. Li's Product Activision\n\t\t08. Countdown\n\t\t09. Tooltip Active\n\t\t10. Scroll Up\n\t\t11. Category Menu\n\t\t12. Li's Product Activision\n\t\t13. FAQ Accordion\n\t\t14. Toggle Function Active\n\t\t15. Li's Blog Gallery Slider\n\t\t16. Counter Js\n\t\t17. Price slider\n\t\t18. Category..."
+    },
+    {
+      "path": "price negotiation\\static\\js\\owl.carousel.min.js",
+      "size_bytes": 42766,
+      "lines": 7,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "/**\n * Owl Carousel v2.2.1\n * Copyright 2013-2017 David Deutsch\n * Licensed under  ()\n */\n!function(a,b,c,d){function e(b,c){this.settings=null,this.options=a.extend({},e.Defaults,c),this.$element=a(b),this._handlers={},this._plugins={},this._supress={},this._current=null,this._speed=null,this._coordinates=[],this._breakpoint=null,this._width=null,this._items=[],this._clones=[],this._mergers=[],this._widths=[],this._invalidated={},this._pipe=[],this._drag={time:null,target:null,pointer:null,stage:{start:null,current:null},direction:null},this._states={current:{},tags:{initializing:[\"busy\"],animating:[\"busy\"],dragging:[\"interacting\"]}},a.each([\"onResize\",\"onThrottledResize\"],a.proxy(function(b,c){this._handlers[c]=a.proxy(this[c],this)},this)),a.each(e.Plugins,a.proxy(function(a,b){this._pl..."
+    },
+    {
+      "path": "price negotiation\\static\\js\\scrollUp.min.js",
+      "size_bytes": 2139,
+      "lines": 11,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "/*************************************\n\tScroll Up\n**************************************/\n/*!\n * scrollup v2.4.1\n * \n * Url: http://markgoodyear.com/labs/scrollup/\n * Copyright (c) Mark Goodyear â€” @markgdyr â€” http://markgoodyear.com\n * License: MIT\n */\n!function(l,o,e){\"use strict\";l.fn.scrollUp=function(o){l.data(e.body,\"scrollUp\")||(l.data(e.body,\"scrollUp\",!0),l.fn.scrollUp.init(o))},l.fn.scrollUp.init=function(r){var s,t,c,i,n,a,d,p=l.fn.scrollUp.settings=l.extend({},l.fn.scrollUp.defaults,r),f=!1;switch(d=p.scrollTrigger?l(p.scrollTrigger):l(\"<a/>\",{id:p.scrollName,href:\"#top\"}),p.scrollTitle&&d.attr(\"title\",p.scrollTitle),d.appendTo(\"body\"),p.scrollImg||p.scrollTrigger||d.html(p.scrollText),d.css({display:\"none\",position:\"fixed\",zIndex:p.zIndex}),p.activeOverlay&&l(\"<div/>\",{id:p..."
+    },
+    {
+      "path": "price negotiation\\static\\js\\slick.min.js",
+      "size_bytes": 41953,
+      "lines": 18,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "/*\n     _ _      _       _\n ___| (_) ___| | __  (_)___\n/ __| | |/ __| |/ /  | / __|\n\\__ \\ | | (__|   < _ | \\__ \\\n|___/_|_|\\___|_|\\_(_)/ |___/\n                   |__/\n\n Version: 1.6.0\n  Author: Ken Wheeler\n Website: http://kenwheeler.github.io\n    Docs: http://kenwheeler.github.io/slick\n    Repo: http://github.com/kenwheeler/slick\n  Issues: http://github.com/kenwheeler/slick/issues\n\n */\n!function(a){\"use strict\";\"function\"==typeof define&&define.amd?define([\"jquery\"],a):\"undefined\"!=typeof exports?module.exports=a(require(\"jquery\")):a(jQuery)}(function(a){\"use strict\";var b=window.Slick||{};b=function(){function c(c,d){var f,e=this;e.defaults={accessibility:!0,adaptiveHeight:!1,appendArrows:a(c),appendDots:a(c),arrows:!0,asNavFor:null,prevArrow:'<button type=\"button\" data-role=\"none\" class=..."
+    },
+    {
+      "path": "price negotiation\\static\\js\\vendor\\jquery-1.12.4.min.js",
+      "size_bytes": 97162,
+      "lines": 5,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "/*! jQuery v1.12.4 | (c) jQuery Foundation | jquery.org/license */\n!function(a,b){\"object\"==typeof module&&\"object\"==typeof module.exports?module.exports=a.document?b(a,!0):function(a){if(!a.document)throw new Error(\"jQuery requires a window with a document\");return b(a)}:b(a)}(\"undefined\"!=typeof window?window:this,function(a,b){var c=[],d=a.document,e=c.slice,f=c.concat,g=c.push,h=c.indexOf,i={},j=i.toString,k=i.hasOwnProperty,l={},m=\"1.12.4\",n=function(a,b){return new n.fn.init(a,b)},o=/^[\\s\\uFEFF\\xA0]+|[\\s\\uFEFF\\xA0]+$/g,p=/^-ms-/,q=/-([\\da-z])/gi,r=function(a,b){return b.toUpperCase()};n.fn=n.prototype={jquery:m,constructor:n,selector:\"\",length:0,toArray:function(){return e.call(this)},get:function(a){return null!=a?0>a?this[a+this.length]:this[a]:e.call(this)},pushStack:function(a){v..."
+    },
+    {
+      "path": "price negotiation\\static\\js\\vendor\\modernizr-2.8.3.min.js",
+      "size_bytes": 15514,
+      "lines": 5,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "/* Modernizr 2.8.3 (Custom Build) | MIT & BSD\n * Build: http://modernizr.com/download/#-fontface-backgroundsize-borderimage-borderradius-boxshadow-flexbox-hsla-multiplebgs-opacity-rgba-textshadow-cssanimations-csscolumns-generatedcontent-cssgradients-cssreflections-csstransforms-csstransforms3d-csstransitions-applicationcache-canvas-canvastext-draganddrop-hashchange-history-audio-video-indexeddb-input-inputtypes-localstorage-postmessage-sessionstorage-websockets-websqldatabase-webworkers-geolocation-inlinesvg-smil-svg-svgclippaths-touch-webgl-shiv-mq-cssclasses-addtest-prefixed-teststyles-testprop-testallprops-hasevent-prefixes-domprefixes-load\n */\n;window.Modernizr=function(a,b,c){function D(a){j.cssText=a}function E(a,b){return D(n.join(a+\";\")+(b||\"\"))}function F(a,b){return typeof a===b..."
+    },
+    {
+      "path": "price negotiation\\static\\js\\vendor\\popper.min.js",
+      "size_bytes": 19188,
+      "lines": 6,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "/*\n Copyright (C) Federico Zivolo 2017\n Distributed under the MIT License (license terms are at http://opensource.org/licenses/MIT).\n */(function(e,t){'object'==typeof exports&&'undefined'!=typeof module?module.exports=t():'function'==typeof define&&define.amd?define(t):e.Popper=t()})(this,function(){'use strict';function e(e){return e&&'[object Function]'==={}.toString.call(e)}function t(e,t){if(1!==e.nodeType)return[];var o=getComputedStyle(e,null);return t?o[t]:o}function o(e){return'HTML'===e.nodeName?e:e.parentNode||e.host}function n(e){if(!e)return document.body;switch(e.nodeName){case'HTML':case'BODY':return e.ownerDocument.body;case'#document':return e.body;}var i=t(e),r=i.overflow,p=i.overflowX,s=i.overflowY;return /(auto|scroll)/.test(r+s+p)?e:n(o(e))}function r(e){var o=e&&e.off..."
+    },
+    {
+      "path": "price negotiation\\static\\js\\venobox.min.js",
+      "size_bytes": 9756,
+      "lines": 12,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "/*\n * VenoBox - jQuery Plugin\n * version: 1.8.1\n * @requires jQuery >= 1.7.0\n *\n * Examples at http://veno.es/venobox/\n * License: MIT License\n * License URI: https://github.com/nicolafranchini/VenoBox/blob/master/LICENSE\n * Copyright 2013-2017 Nicola Franchini - @nicolafranchini\n *\n */\n!function(e){\"use strict\";var o,t,a,i,s,n,c,r,d,l,v,u,b,p,m,f,h,g,k,x,y,w,C,_,P,B,E,O,U,D,M,N,V,z,R,X,Y,j,W,$;e.fn.extend({venobox:function(q){var I=this,A={arrowsColor:\"#B6B6B6\",autoplay:!1,bgcolor:\"#fff\",border:\"0\",closeBackground:\"#161617\",closeColor:\"#d2d2d2\",framewidth:\"\",frameheight:\"\",infinigall:!1,htmlClose:\"&times;\",htmlNext:\"<span>Next</span>\",htmlPrev:\"<span>Prev</span>\",numeratio:!1,numerationBackground:\"#161617\",numerationColor:\"#d2d2d2\",numerationPosition:\"top\",overlayClose:!0,overlayColor:\"rg..."
+    },
+    {
+      "path": "price negotiation\\static\\js\\waypoints.min.js",
+      "size_bytes": 8044,
+      "lines": 8,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "// Generated by CoffeeScript 1.6.2\n/*\njQuery Waypoints - v2.0.3\nCopyright (c) 2011-2013 Caleb Troughton\nDual licensed under the MIT license and GPL license.\nhttps://github.com/imakewebthings/jquery-waypoints/blob/master/licenses.txt\n*/\n(function(){var t=[].indexOf||function(t){for(var e=0,n=this.length;e<n;e++){if(e in this&&this[e]===t)return e}return-1},e=[].slice;(function(t,e){if(typeof define===\"function\"&&define.amd){return define(\"waypoints\",[\"jquery\"],function(n){return e(n,t)})}else{return e(t.jQuery,t)}})(this,function(n,r){var i,o,l,s,f,u,a,c,h,d,p,y,v,w,g,m;i=n(r);c=t.call(r,\"ontouchstart\")>=0;s={horizontal:{},vertical:{}};f=1;a={};u=\"waypoints-context-id\";p=\"resize.waypoints\";y=\"scroll.waypoints\";v=1;w=\"waypoints-waypoint-ids\";g=\"waypoint\";m=\"waypoints\";o=function(){function t..."
+    },
+    {
+      "path": "price negotiation\\static\\js\\wow.min.js",
+      "size_bytes": 8415,
+      "lines": 2,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "/*! WOW - v1.1.3 - 2016-05-06\n* Copyright (c) 2016 Matthieu Aussaguel;*/(function(){var a,b,c,d,e,f=function(a,b){return function(){return a.apply(b,arguments)}},g=[].indexOf||function(a){for(var b=0,c=this.length;c>b;b++)if(b in this&&this[b]===a)return b;return-1};b=function(){function a(){}return a.prototype.extend=function(a,b){var c,d;for(c in b)d=b[c],null==a[c]&&(a[c]=d);return a},a.prototype.isMobile=function(a){return/Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(a)},a.prototype.createEvent=function(a,b,c,d){var e;return null==b&&(b=!1),null==c&&(c=!1),null==d&&(d=null),null!=document.createEvent?(e=document.createEvent(\"CustomEvent\"),e.initCustomEvent(a,b,c,d)):null!=document.createEventObject?(e=document.createEventObject(),e.eventType=a):e.eventName=a,e},..."
+    },
+    {
+      "path": "price negotiation\\static\\style.css",
+      "size_bytes": 128648,
+      "lines": 5438,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "/*-----------------------------------------------------------------------------------\n\t\tTemplate Name: limupa - Digital Products Store ECommerce Bootstrap 4 Template\n\t\tTemplate URI: http://bootexperts.com\n\t\tDescription: This is digital products store html5 template for eCommerce websites, nice and clean design;\n\t\tAuthor: HasTech\n\t\tAuthor URI: \n\t\tVersion: 1.0\n-----------------------------------------------------------------------------------\n\t\tCSS INDEX\n\t\t===================\n\t\t01. Default Style\n\t\t\t1.1 Basic\n\t\t\t1.2 Transition\n\t\t\t1.3 Section Title\n\t\t\t1.4 Default Button\n\t\t\t1.5 Text Color\n\t\t\t1.6 Input\n\t\t\t1.8 Background Variation Set\n\t\t\t1.9 Animation\n\t\t\t1.10 All Navigation & Pagination\n\t\t\t1.11 Owl Carousel Box Shadow\n\t\t\t1.12 Li's Mobile Menu Customization \n\t\t\t1.13 Modal Area\n\t\t\t1.14 Scroll Up\n\t\t..."
+    },
+    {
+      "path": "price negotiation\\static\\theia-sticky-sidebar",
+      "size_bytes": 243,
+      "lines": 2,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>051A248E1F928DC6</RequestId><HostId>IjrWleCdt75FzhntPmCQnu/YtFhboOoFkWxx8t797vxc+zN1teQcfcvKoMmNE1IU6Ae28tpYqYg=</HostId></Error>"
+    },
+    {
+      "path": "price negotiation\\templates\\about-us.html",
+      "size_bytes": 55980,
+      "lines": 807,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "**Title**:  About Us || limupa - Digital Products Store eCommerce Bootstrap 4 Template\n**Type**: Login Page\n**Elements**:  3 forms, 3 inputs, 6 buttons, 23 scripts, 58 links, 29 images, 158 divs\n**Text Content Preview**: About Us || limupa - Digital Products Store eCommerce Bootstrap 4 Template You are using an outdated browser. Please upgrade your browser to improve your experience. All Laptops - - Prime Video - - - - All Videos - - - - Blouses - - - - Evening Dresses - - - - Summer Dresses - - - - T-shirts - - - - Rent or Buy - - - - Your Watchlist - - - - Watch Anywhere - - - - Getting Started - - - - Computers - - - - More to Explore - - - - TV &amp; Video - - - - Audio &amp; Theater - - - - Camera, Photo - ..."
+    },
+    {
+      "path": "price negotiation\\templates\\chatbot.html",
+      "size_bytes": 1593,
+      "lines": 39,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "**Title**:  Chatbot in JavaScript | CodingNepal\n**Type**: HTML Page\n**Elements**:  1 buttons, 1 scripts, 3 divs\n**Text Content Preview**: Chatbot in JavaScript | CodingNepal mode_comment close Chatbot close smart_toy Hi there 👋 How can I help you today? send Price Negotiation"
+    },
+    {
+      "path": "price negotiation\\templates\\contact.html",
+      "size_bytes": 57727,
+      "lines": 873,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "**Title**:  Contact || limupa - Digital Products Store eCommerce Bootstrap 4 Template\n**Type**: Login Page\n**Elements**:  4 forms, 6 inputs, 7 buttons, 25 scripts, 38 links, 20 images, 115 divs\n**Text Content Preview**: Contact || limupa - Digital Products Store eCommerce Bootstrap 4 Template"
+    },
+    {
+      "path": "price negotiation\\templates\\index.html",
+      "size_bytes": 259093,
+      "lines": 3181,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "**Title**:  Price Negotiator Ecommerce Chatbot\n**Type**: Login Page\n**Elements**:  3 forms, 3 inputs, 7 buttons, 23 scripts, 382 links, 79 images, 665 divs\n**Text Content Preview**: Price Negotiator Ecommerce Chatbot You are using an outdated browser. Please upgrade your browser to improve your experience. All Laptops - - Prime Video - - - - All Videos - - - - Blouses - - - - Evening Dresses - - - - Summer Dresses - - - - T-shirts - - - - Rent or Buy - - - - Your Watchlist - - - - Watch Anywhere - - - - Getting Started - - - - Computers - - - - More to Explore - - - - TV &amp; Video - - - - Audio &amp; Theater - - - - Camera, Photo - - - - Cell Phones - - - - Headphones - -..."
+    },
+    {
+      "path": "price negotiation\\templates\\login-register.html",
+      "size_bytes": 49493,
+      "lines": 699,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "**Title**:  Login Register || limupa - Digital Products Store eCommerce Bootstrap 4 Template\n**Type**: Login Page\n**Elements**:  5 forms, 11 inputs, 8 buttons, 23 scripts, 39 links, 20 images, 118 divs\n**Text Content Preview**: Login Register || limupa - Digital Products Store eCommerce Bootstrap 4 Template You are using an outdated browser. Please upgrade your browser to improve your experience. All Laptops - - Prime Video - - - - All Videos - - - - Blouses - - - - Evening Dresses - - - - Summer Dresses - - - - T-shirts - - - - Rent or Buy - - - - Your Watchlist - - - - Watch Anywhere - - - - Getting Started - - - - Computers - - - - More to Explore - - - - TV &amp; Video - - - - Audio &amp; Theater - - - - Camera, Ph..."
+    },
+    {
+      "path": "price negotiation\\templates\\shop-3-column.html",
+      "size_bytes": 151562,
+      "lines": 1750,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "**Title**:  Shop Three Column || limupa - Digital Products Store eCommerce Bootstrap 4 Template\n**Type**: Login Page\n**Elements**:  3 forms, 3 inputs, 7 buttons, 23 scripts, 190 links, 45 images, 361 divs\n**Text Content Preview**: Shop Three Column || limupa - Digital Products Store eCommerce Bootstrap 4 Template You are using an outdated browser. Please upgrade your browser to improve your experience. All Laptops - - Prime Video - - - - All Videos - - - - Blouses - - - - Evening Dresses - - - - Summer Dresses - - - - T-shirts - - - - Rent or Buy - - - - Your Watchlist - - - - Watch Anywhere - - - - Getting Started - - - - Computers - - - - More to Explore - - - - TV &amp; Video - - - - Audio &amp; Theater - - - - Camera,..."
+    },
+    {
+      "path": "price negotiation\\templates\\shopping-cart.html",
+      "size_bytes": 51222,
+      "lines": 726,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "**Title**:  Shopping Cart || limupa - Digital Products Store eCommerce Bootstrap 4 Template\n**Type**: Login Page\n**Elements**:  4 forms, 8 inputs, 7 buttons, 23 scripts, 45 links, 22 images, 117 divs\n**Text Content Preview**: Shopping Cart || limupa - Digital Products Store eCommerce Bootstrap 4 Template You are using an outdated browser. Please upgrade your browser to improve your experience. All Laptops - - Prime Video - - - - All Videos - - - - Blouses - - - - Evening Dresses - - - - Summer Dresses - - - - T-shirts - - - - Rent or Buy - - - - Your Watchlist - - - - Watch Anywhere - - - - Getting Started - - - - Computers - - - - More to Explore - - - - TV &amp; Video - - - - Audio &amp; Theater - - - - Camera, Pho..."
+    },
+    {
+      "path": "price negotiation\\templates\\single-product.html",
+      "size_bytes": 90594,
+      "lines": 1190,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "**Title**:  Single Product || limupa - Digital Products Store eCommerce Bootstrap 4 Template\n**Type**: Login Page\n**Elements**:  5 forms, 6 inputs, 8 buttons, 23 scripts, 94 links, 40 images, 230 divs\n**Text Content Preview**: Single Product || limupa - Digital Products Store eCommerce Bootstrap 4 Template You are using an outdated browser. Please upgrade your browser to improve your experience. All Laptops - - Prime Video - - - - All Videos - - - - Blouses - - - - Evening Dresses - - - - Summer Dresses - - - - T-shirts - - - - Rent or Buy - - - - Your Watchlist - - - - Watch Anywhere - - - - Getting Started - - - - Computers - - - - More to Explore - - - - TV &amp; Video - - - - Audio &amp; Theater - - - - Camera, Ph..."
+    },
+    {
+      "path": "price negotiation\\templates\\wishlist.html",
+      "size_bytes": 49273,
+      "lines": 688,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "**Title**:  Wishlist || limupa - Digital Products Store eCommerce Bootstrap 4 Template\n**Type**: Login Page\n**Elements**:  4 forms, 3 inputs, 7 buttons, 23 scripts, 50 links, 23 images, 103 divs\n**Text Content Preview**: Wishlist || limupa - Digital Products Store eCommerce Bootstrap 4 Template You are using an outdated browser. Please upgrade your browser to improve your experience. All Laptops - - Prime Video - - - - All Videos - - - - Blouses - - - - Evening Dresses - - - - Summer Dresses - - - - T-shirts - - - - Rent or Buy - - - - Your Watchlist - - - - Watch Anywhere - - - - Getting Started - - - - Computers - - - - More to Explore - - - - TV &amp; Video - - - - Audio &amp; Theater - - - - Camera, Photo - ..."
+    },
+    {
+      "path": "price negotiation.rar",
+      "size_bytes": 20139911,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "",
+      "error": "Binary file"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 4382,
+      "lines": 78,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "**Title**: Price Negotiation ChatBot\n**Sections (8)**: Price Negotiation ChatBot, Problem Statement, Solution Analysis, Functionality Overview, Basic Workflow, Execution Procedure, OUTPUT, Video OUTPUT\n**Content Preview**:\n  - Problem Statement: The existing system relies on manual price negotiations between customers and sales representatives, leading to inefficiencies, errors, and inconsistency. This approach is time-consuming and can resul\n  - Solution Analysis: The proposed enhancements to the features a Machine Learning NLP Price Negotiation Chatbot designed to facilitate seamless communication between users and an e-commerce platform. The chatbot employs D\n  - Functionality Overview: - Homepage: Design a homepage to showcase available products. - Category/Collection Page: Display products belonging to a particular category. - Cart Page: Show items added to the cart. - Contact Page\n  - Basic Workflow: - Clone the GitHub repository to your local machine. - Set up the development environment according to the instructions provided. - Implement the required functionality, ensuring modular and maintaina\n  - Execution Procedure: - Initially, extract the project folder. - Open Dialogflow in your browser at https://dialogflow.cloud.google.com/. - Open app.py and run the command python app.py in the terminal. - Open the command\n**Links**: 10 reference(s)\n**Word Count**: ~520 words"
+    },
+    {
+      "path": "wireframe.docx",
+      "size_bytes": 851565,
+      "lines": 0,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "summary": "**Document Type**: DOCX (201 words)\n**Content Preview**: Wireframe Machine Learning NLP Price Negotiation Chatbot - Sarampenta Praveen Content Abstract Output 2.1. Login Page 2.2. Home Page 2.3. Start Conversation 2.4. New Order 2.5. Adding items to cart 2.6. Billing 2.7. Price Negotiation 2.8. Finalizing Amount Abstract: This project focuses on the development of a Machine Learning Natural Language Processing (NLP) Price Negotiation Chatbot, employing various technologies to enhance its functionality. The chatbot utilizes Dialogflow as an interface for seamless communication between the backend and frontend, providing a user-friendly experience. The Cassandra Database is employed to efficiently store login details, track product availability, and preserve negotiated prices and entire conversation histories. The backend of the chatbot is powered by Python Flask, ensuring robust and scalable performance. To facilitate accessibility across devices, NGROK is employed to run the chatbot as an HTTPS server. This setup allows users to engage in price negotiations and product inquiries effortlessly, while also enabling the system to store and retrieve pertinent information for a streamlined user experience. The amalgamation of these technologies forms a comprehensive solution for an intelligent, efficient, and adaptable price negotiation Chatbot. Output Login page Home page Start conversation New order Adding items to Cart Billing Price Negotiating Finalizing amount Thank You"
+    }
+  ]
+}

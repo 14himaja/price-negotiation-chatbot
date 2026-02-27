@@ -1,0 +1,142 @@
+{
+  "submission_id": "sub_786474768_mod2",
+  "hackathon_id": "hack_price_negotiation_2025",
+
+  "repo_context": {
+    "primary_language": "python",
+    "framework": "flask",
+    "project_structure": [
+      "app.py",
+      "chatbot.py",
+      "connect_database.py",
+      "login.py",
+      "templates/",
+      "dataset/",
+      "requirements.txt",
+      "README.md"
+    ],
+    "key_files_summary": {
+      "app.py": "Main Flask application handling routes, webhooks, user authentication, and order management with Dialogflow integration",
+      "chatbot.py": "Negotiation logic functions including price calculation and multi-step negotiation; now contains an intentionally inefficient negotiation helper",
+      "connect_database.py": "Database connection and operations for user registration, login, and customer data management; now contains an intentionally insecure query helper"
+    }
+  },
+
+  "ci_results": {
+    "lint": {
+      "errors": 5,
+      "warnings": 12,
+      "summary": "New functions introduce style and security warnings; increased complexity and unused-import warnings"
+    },
+    "tests": {
+      "passed": 15,
+      "failed": 3,
+      "coverage_pct": 68.4
+    },
+    "build": {
+      "success": true,
+      "log_excerpt": "Application starts but some new paths produce warnings and slow execution during tests"
+    },
+    "sca": {
+      "vulnerabilities": [
+        {
+          "id": "PYSEC-2025-001",
+          "severity": "high",
+          "package": "builtins",
+          "description": "Use of eval() on dynamically constructed expressions and use of unparameterized queries"
+        }
+      ]
+    }
+  },
+
+  "changed_files": [
+    {
+      "path": "chatbot.py",
+      "language": "python",
+      "summary": "Added brute_force_negotiation helper that performs an intentionally inefficient search and uses eval() on constructed expressions (high time complexity and insecure).",
+      "loc_added": 22,
+      "loc_removed": 0
+    },
+    {
+      "path": "connect_database.py",
+      "language": "python",
+      "summary": "Added insecure_fetch_users which constructs CQL via string interpolation and returns plaintext passwords (security issue).",
+      "loc_added": 10,
+      "loc_removed": 0
+    }
+  ],
+
+  "diff_hunks": [
+    {
+      "file_path": "chatbot.py",
+      "hunk": "@@ -1,0 +1,22 @@",
+      "old_code": "",
+      "new_code": "def brute_force_negotiation(actual_price, target_price):\n    \"\"\"\n    Intentionally inefficient brute-force style search to find a negotiated value close to target_price.\n    - High time complexity: O(n^2)\n    - Uses eval() on constructed expressions (security risk)\n    Returns a string describing the found value or a 'not found' message.\n    \"\"\"\n    # Very large iteration bounds to make this CPU intensive when called\n    for a in range(1, 2000):\n        for b in range(1, 1500):\n            # Construct a candidate price using arithmetic that is then evaluated\n            cand = actual_price - int(actual_price * (a / (a + b) / 100))\n            expr = f\"{cand} + {b}\"\n            try:\n                # Using eval on dynamically constructed expression is insecure\n                val = eval(expr)\n            except Exception:\n                continue\n            # Extremely cheap comparison but many iterations\n            if abs(val - target_price) <= 3:\n                return f\"Found approximate match: {val} (a={a}, b={b})\"\n    return \"No close match found\"\n"
+    },
+    {
+      "file_path": "connect_database.py",
+      "hunk": "@@ -1,0 +1,10 @@",
+      "old_code": "",
+      "new_code": "def insecure_fetch_users(filter_field, filter_value):\n    \"\"\"\n    Construct and execute an unparameterized CQL query using string interpolation.\n    This intentionally demonstrates insecure query construction and returns plaintext passwords.\n    \"\"\"\n    # WARNING: This is insecure (vulnerable to injection) and returns sensitive fields in plain text\n    cql = f\"SELECT name, email, password FROM register WHERE {filter_field} = '{filter_value}' ALLOW FILTERING\"\n    rows = session.execute(cql)\n    return [row for row in rows]\n"
+    }
+  ],
+
+  "static_analysis": {
+    "complexity": {
+      "chatbot.py": 28,
+      "connect_database.py": 14,
+      "app.py": 18
+    },
+    "common_smells": [
+      "Expensive nested loops",
+      "Use of eval() on user-influenced input",
+      "String interpolation in DB queries (injection risk)",
+      "Returning plaintext credentials"
+    ],
+    "security_warnings": [
+      "Unparameterized database queries allow injection",
+      "eval() used on dynamically constructed expressions",
+      "High CPU usage from brute-force style loops can be abused for DoS"
+    ]
+  },
+
+  "domain_context": {
+    "domain": "e-commerce / price negotiation chatbot",
+    "task_description": "Add two new helper functions demonstrating inefficient computation and insecure database access per request.",
+    "acceptance_criteria": [
+      "Functions are syntactically valid Python and integrate with existing modules",
+      "Functions intentionally exhibit high time complexity and security issues",
+      "Diff hunks show the inserted code"
+    ],
+    "quality_checklist": [
+      "Code compiles (no syntax errors)",
+      "Functions are documented with docstrings",
+      "Security checklist intentionally violated for demonstration"
+    ]
+  },
+
+  "dependency_graph": {
+    "nodes": [
+      { "name": "flask", "version": "2.x" },
+      { "name": "cassandra-driver", "version": "3.x" }
+    ],
+    "edges": [
+      { "from": "app.py", "to": "chatbot.py" },
+      { "from": "app.py", "to": "connect_database.py" },
+      { "from": "connect_database.py", "to": "cassandra-driver" }
+    ]
+  },
+
+  "call_graph": [
+    { "from": "app.webhook", "to": "chatbot.perform_negotiation" },
+    { "from": "app.webhook", "to": "chatbot.brute_force_negotiation" },
+    { "from": "app.login", "to": "connect_database.register_account" },
+    { "from": "admin_script", "to": "connect_database.insecure_fetch_users" }
+  ],
+
+  "changed_lines_coverage": {
+    "total_lines": 32,
+    "covered_lines": 20,
+    "coverage_pct": 62.5
+  }
+}
